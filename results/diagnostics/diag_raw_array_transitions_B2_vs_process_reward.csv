@@ -1,0 +1,5 @@
+A,B,benchmark,metric,n,A_wrong_B_correct,A_correct_B_wrong,both_correct,both_wrong,net_B_minus_A,A_mean,B_mean,delta_B_minus_A
+B2_sft (fair baseline),process-reward (ours),pope,accuracy,3000,74,40,2569,317,34,0.8696666666666667,0.881,0.011333333333333306
+B2_sft (fair baseline),process-reward (ours),mathvista,accuracy,1000,23,17,507,453,6,0.524,0.53,0.006000000000000005
+B2_sft (fair baseline),process-reward (ours),mmstar,accuracy,500,22,16,208,254,6,0.448,0.46,0.01200000000000001
+B2_sft (fair baseline),process-reward (ours),chair,chair_s_hallucinated_caption,200,55,44,52,49,11,0.52,0.465,-0.05499999999999999

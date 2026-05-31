@@ -1,0 +1,8 @@
+gold,transition,count
+no,B2_sft40_harms,3
+no,both_correct,82
+no,both_wrong,2
+yes,B2_sft40_harms,3
+yes,B2_sft40_rescues,3
+yes,both_correct,62
+yes,both_wrong,37

@@ -1,0 +1,3 @@
+{
+  "skipped": "ImportError: cannot import name 'PAPOTrainer' from 'trl' (/usr/local/lib/python3.12/dist-packages/trl/__init__.py)"
+}

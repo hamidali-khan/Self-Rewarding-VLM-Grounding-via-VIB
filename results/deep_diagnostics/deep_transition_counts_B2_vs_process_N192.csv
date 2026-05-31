@@ -1,0 +1,8 @@
+gold,transition,count
+no,both_correct,82
+no,both_wrong,3
+no,process_reward40_rescues,2
+yes,both_correct,63
+yes,both_wrong,38
+yes,process_reward40_harms,2
+yes,process_reward40_rescues,2

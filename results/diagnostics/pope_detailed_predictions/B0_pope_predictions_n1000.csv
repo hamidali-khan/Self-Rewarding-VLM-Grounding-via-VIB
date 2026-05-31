@@ -1,0 +1,1096 @@
+row_idx,id,image_id,question,gold,pred,correct,unparsed,raw_output,method,adapter
+0,COCO_val2014_000000429580_0,COCO_val2014_000000429580,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+1,COCO_val2014_000000376959_1,COCO_val2014_000000376959,Is there a chair in the image?,yes,unparsed,0,1,"<think>The child is sitting on a chair, which can be seen behind her. The chair has a wooden frame and is positioned under the child's seat. Therefore, yes, there is a chair in the image.</think>",B0,None
+2,COCO_val2014_000000159969_2,COCO_val2014_000000159969,Is there a backpack in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+3,COCO_val2014_000000131115_3,COCO_val2014_000000131115,Is there a person in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+4,COCO_val2014_000000575755_4,COCO_val2014_000000575755,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+5,COCO_val2014_000000287305_5,COCO_val2014_000000287305,Is there a car in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+6,COCO_val2014_000000510138_6,COCO_val2014_000000510138,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The man is sitting at a table with a laptop and a wine glass.",B0,None
+7,COCO_val2014_000000358255_7,COCO_val2014_000000358255,Is there a teddy bear in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+8,COCO_val2014_000000224155_8,COCO_val2014_000000224155,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+9,COCO_val2014_000000031971_9,COCO_val2014_000000031971,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+10,COCO_val2014_000000384040_10,COCO_val2014_000000384040,Is there a spoon in the image?,yes,unparsed,0,1,<think>The image shows a plate with an omelette and a piece of bread on it. There is no spoon visible in the image. The focus is on the food items presented on the plate.</think>,B0,None
+11,COCO_val2014_000000252135_11,COCO_val2014_000000252135,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+12,COCO_val2014_000000214421_12,COCO_val2014_000000214421,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+13,COCO_val2014_000000449432_13,COCO_val2014_000000449432,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+14,COCO_val2014_000000033270_14,COCO_val2014_000000033270,Is there a couch in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+15,COCO_val2014_000000348469_15,COCO_val2014_000000348469,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+16,COCO_val2014_000000209755_16,COCO_val2014_000000209755,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+17,COCO_val2014_000000355256_17,COCO_val2014_000000355256,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+18,COCO_val2014_000000105732_18,COCO_val2014_000000105732,Is there a dining table in the image?,no,no,1,0,There is no existence of a dining table in any of the captions provided.,B0,None
+19,COCO_val2014_000000265719_19,COCO_val2014_000000265719,Is there a fork in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+20,COCO_val2014_000000280734_20,COCO_val2014_000000280734,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+21,COCO_val2014_000000348469_21,COCO_val2014_000000348469,Is there a bird in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+22,COCO_val2014_000000263594_22,COCO_val2014_000000263594,Is there a bird in the image?,yes,unparsed,0,1,"<think>The image shows a white sedan parked on the side of a street with a bird standing near its rear tire. The bird appears to be a small, white bird, possibly a heron or egret, which is commonly found in urban areas and often forages near vehicles. </think>
+<answer>Yes",B0,None
+23,COCO_val2014_000000125524_23,COCO_val2014_000000125524,Is there a fire hydrant in the image?,yes,yes,1,0,"Yes, there is a red fire hydrant in the image. It is positioned on the left side of the street and is clearly visible against the backdrop of a bus and other vehicles.",B0,None
+24,COCO_val2014_000000219622_24,COCO_val2014_000000219622,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+25,COCO_val2014_000000526368_25,COCO_val2014_000000526368,Is there a chair in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+26,COCO_val2014_000000039516_26,COCO_val2014_000000039516,Is there a dining table in the image?,no,yes,0,0,<answer>yes</answer>,B0,None
+27,COCO_val2014_000000100238_27,COCO_val2014_000000100238,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+28,COCO_val2014_000000574454_28,COCO_val2014_000000574454,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. They are kite surfing on the water near the beach.",B0,None
+29,COCO_val2014_000000079446_29,COCO_val2014_000000079446,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or body parts in the image description.,B0,None
+30,COCO_val2014_000000396338_30,COCO_val2014_000000396338,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is wearing white clothing and is walking on the wet street.",B0,None
+31,COCO_val2014_000000538054_31,COCO_val2014_000000538054,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+32,COCO_val2014_000000205206_32,COCO_val2014_000000205206,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+33,COCO_val2014_000000534516_33,COCO_val2014_000000534516,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+34,COCO_val2014_000000533201_34,COCO_val2014_000000533201,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+35,COCO_val2014_000000001171_35,COCO_val2014_000000001171,Is there a car in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+36,COCO_val2014_000000366141_36,COCO_val2014_000000366141,Is there a tv in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+37,COCO_val2014_000000246199_37,COCO_val2014_000000246199,Is there a dining table in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+38,COCO_val2014_000000068418_38,COCO_val2014_000000068418,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+39,COCO_val2014_000000511622_39,COCO_val2014_000000511622,Is there a scissors in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+40,COCO_val2014_000000198312_40,COCO_val2014_000000198312,Is there a couch in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+41,COCO_val2014_000000239130_41,COCO_val2014_000000239130,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is riding a bicycle and talking on a cell phone while wearing a helmet for safety.",B0,None
+42,COCO_val2014_000000378751_42,COCO_val2014_000000378751,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+43,COCO_val2014_000000574057_43,COCO_val2014_000000574057,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+44,COCO_val2014_000000506483_44,COCO_val2014_000000506483,Is there a person in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+45,COCO_val2014_000000044801_45,COCO_val2014_000000044801,Is there a truck in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+46,COCO_val2014_000000044801_46,COCO_val2014_000000044801,Is there a person in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+47,COCO_val2014_000000252911_47,COCO_val2014_000000252911,Is there a boat in the image?,yes,no,0,0,There is no existence of a boat in the image description.,B0,None
+48,COCO_val2014_000000436127_48,COCO_val2014_000000436127,Is there a clock in the image?,yes,no,0,0,There is no existence of a clock in the image description.,B0,None
+49,COCO_val2014_000000197219_49,COCO_val2014_000000197219,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is wearing a white jacket and is eating pizza at a table with a checkered tablecloth.",B0,None
+50,COCO_val2014_000000489728_50,COCO_val2014_000000489728,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+51,COCO_val2014_000000190788_51,COCO_val2014_000000190788,Is there a bottle in the image?,no,no,1,0,There is no existence of a bottle in the image description.,B0,None
+52,COCO_val2014_000000384040_52,COCO_val2014_000000384040,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+53,COCO_val2014_000000498374_53,COCO_val2014_000000498374,Is there a sink in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+54,COCO_val2014_000000456178_54,COCO_val2014_000000456178,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+55,COCO_val2014_000000536073_55,COCO_val2014_000000536073,Is there a bottle in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+56,COCO_val2014_000000018150_56,COCO_val2014_000000018150,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is wearing a blue hoodie with a pattern and has a beard.",B0,None
+57,COCO_val2014_000000073182_57,COCO_val2014_000000073182,Is there a handbag in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+58,COCO_val2014_000000049473_58,COCO_val2014_000000049473,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or person in the image description.,B0,None
+59,COCO_val2014_000000013348_59,COCO_val2014_000000013348,Is there a truck in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+60,COCO_val2014_000000245448_60,COCO_val2014_000000245448,Is there a truck in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+61,COCO_val2014_000000156704_61,COCO_val2014_000000156704,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+62,COCO_val2014_000000070813_62,COCO_val2014_000000070813,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+63,COCO_val2014_000000443240_63,COCO_val2014_000000443240,Is there a chair in the image?,yes,unparsed,0,1,"<think>The image shows a couch and a television set on the grass near a sidewalk. There is no mention of a chair in the image description. Therefore, based on the information provided, there is no chair present in the image.</think>",B0,None
+64,COCO_val2014_000000429706_64,COCO_val2014_000000429706,Is there a tv in the image?,yes,yes,1,0,"<answer>
+Yes, there is a TV in the image. It is located on the right side of the baggage claim area, displaying information or advertisements for passengers.",B0,None
+65,COCO_val2014_000000498374_65,COCO_val2014_000000498374,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+66,COCO_val2014_000000211674_66,COCO_val2014_000000211674,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+67,COCO_val2014_000000407386_67,COCO_val2014_000000407386,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+68,COCO_val2014_000000042190_68,COCO_val2014_000000042190,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The individual appears to be engaged in water skiing or wakeboarding, as they are holding onto a rope and riding on a surfboard-like device over the water.",B0,None
+69,COCO_val2014_000000518177_69,COCO_val2014_000000518177,Is there a toaster in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+70,COCO_val2014_000000329717_70,COCO_val2014_000000329717,Is there a chair in the image?,no,no,1,0,"<think>The image shows a child sitting on a step near a wall and a door. There is no visible furniture like a chair in the image.
+</think>
+<answer>No, there is no chair in the image.</answer>",B0,None
+71,COCO_val2014_000000303099_71,COCO_val2014_000000303099,Is there a cat in the image?,yes,yes,1,0,"Yes, there is a cat in the image.",B0,None
+72,COCO_val2014_000000243158_72,COCO_val2014_000000243158,Is there a vase in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+73,COCO_val2014_000000125524_73,COCO_val2014_000000125524,Is there a bus in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+74,COCO_val2014_000000350898_74,COCO_val2014_000000350898,Is there a spoon in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+75,COCO_val2014_000000302405_75,COCO_val2014_000000302405,Is there a backpack in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+76,COCO_val2014_000000327532_76,COCO_val2014_000000327532,Is there a sports ball in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+77,COCO_val2014_000000354088_77,COCO_val2014_000000354088,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. They are standing near the red bus, possibly waiting or looking at something on the ground.",B0,None
+78,COCO_val2014_000000244455_78,COCO_val2014_000000244455,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+79,COCO_val2014_000000414516_79,COCO_val2014_000000414516,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+80,COCO_val2014_000000246999_80,COCO_val2014_000000246999,Is there a clock in the image?,yes,unparsed,0,1,"<think>I need to carefully examine the image for any visible clocks. The room features floral wallpaper, a fireplace, and various pieces of furniture, but I don't see any clock among these items.
+</think>There is no clock in the image.",B0,None
+81,COCO_val2014_000000299986_81,COCO_val2014_000000299986,Is there a cell phone in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+82,COCO_val2014_000000356424_82,COCO_val2014_000000356424,Is there a bowl in the image?,no,yes,0,0,<answer>Yes</answer>,B0,None
+83,COCO_val2014_000000473199_83,COCO_val2014_000000473199,Is there a bottle in the image?,no,no,1,0,<answer>No</answer>,B0,None
+84,COCO_val2014_000000080022_84,COCO_val2014_000000080022,Is there a tennis racket in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+85,COCO_val2014_000000520524_85,COCO_val2014_000000520524,Is there a chair in the image?,no,no,1,0,<answer>no</answer>,B0,None
+86,COCO_val2014_000000461331_86,COCO_val2014_000000461331,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+87,COCO_val2014_000000557016_87,COCO_val2014_000000557016,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+88,COCO_val2014_000000511341_88,COCO_val2014_000000511341,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+89,COCO_val2014_000000429706_89,COCO_val2014_000000429706,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+90,COCO_val2014_000000021645_90,COCO_val2014_000000021645,Is there a couch in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+91,COCO_val2014_000000236370_91,COCO_val2014_000000236370,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The image shows a group of people sitting in chairs, likely at an event or gathering.",B0,None
+92,COCO_val2014_000000238029_92,COCO_val2014_000000238029,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+93,COCO_val2014_000000307262_93,COCO_val2014_000000307262,Is there a fork in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+94,COCO_val2014_000000391735_94,COCO_val2014_000000391735,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+95,COCO_val2014_000000040361_95,COCO_val2014_000000040361,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+96,COCO_val2014_000000427113_96,COCO_val2014_000000427113,Is there a clock in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+97,COCO_val2014_000000016451_97,COCO_val2014_000000016451,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+98,COCO_val2014_000000246145_98,COCO_val2014_000000246145,Is there a chair in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+99,COCO_val2014_000000415727_99,COCO_val2014_000000415727,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+100,COCO_val2014_000000332025_100,COCO_val2014_000000332025,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. They are standing on the right side of the photo, holding a leash attached to a dog.",B0,None
+101,COCO_val2014_000000155131_101,COCO_val2014_000000155131,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+102,COCO_val2014_000000265719_102,COCO_val2014_000000265719,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The man is wearing a yellow and black jacket and is eating something from a fork.",B0,None
+103,COCO_val2014_000000153865_103,COCO_val2014_000000153865,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. They are standing on the beach near the colorful kites.",B0,None
+104,COCO_val2014_000000073182_104,COCO_val2014_000000073182,Is there a bicycle in the image?,yes,no,0,0,There is no existence of a bicycle in the image description.,B0,None
+105,COCO_val2014_000000291936_105,COCO_val2014_000000291936,Is there a bicycle in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+106,COCO_val2014_000000045685_106,COCO_val2014_000000045685,Is there a sports ball in the image?,yes,yes,1,0,"<think>Yes, there is a sports ball visible in the image. It appears to be yellow and is located on the ground near the person who is running. The presence of the ball suggests that this might be a game or activity involving it, such as dodgeball or catch.
+</think>
+<answer>Yes",B0,None
+107,COCO_val2014_000000084447_107,COCO_val2014_000000084447,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+108,COCO_val2014_000000465275_108,COCO_val2014_000000465275,Is there a clock in the image?,yes,unparsed,0,1,"<think>The image description mentions a red clock hanging on the wall. Therefore, there is indeed a clock in the image.</think>",B0,None
+109,COCO_val2014_000000172342_109,COCO_val2014_000000172342,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+110,COCO_val2014_000000304819_110,COCO_val2014_000000304819,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+111,COCO_val2014_000000298633_111,COCO_val2014_000000298633,Is there a sports ball in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+112,COCO_val2014_000000310196_112,COCO_val2014_000000310196,Is there a snowboard in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+113,COCO_val2014_000000167110_113,COCO_val2014_000000167110,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+114,COCO_val2014_000000365822_114,COCO_val2014_000000365822,Is there a potted plant in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+115,COCO_val2014_000000379404_115,COCO_val2014_000000379404,Is there a dining table in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+116,COCO_val2014_000000295377_116,COCO_val2014_000000295377,Is there a skis in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+117,COCO_val2014_000000038645_117,COCO_val2014_000000038645,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or presence in the image description.,B0,None
+118,COCO_val2014_000000114941_118,COCO_val2014_000000114941,Is there a train in the image?,yes,yes,1,0,"Yes, there is a train in the image. It appears to be a passenger train with a silver and red color scheme. The train is stationed on the tracks, and there is a sign indicating it is heading towards San Jose/Gilroy.",B0,None
+119,COCO_val2014_000000038645_119,COCO_val2014_000000038645,Is there a cup in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+120,COCO_val2014_000000337502_120,COCO_val2014_000000337502,Is there an oven in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+121,COCO_val2014_000000529668_121,COCO_val2014_000000529668,Is there a dining table in the image?,no,no,1,0,There is no existence of a dining table in the image description.,B0,None
+122,COCO_val2014_000000299986_122,COCO_val2014_000000299986,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The individual is sitting on a bench and wearing headphones.",B0,None
+123,COCO_val2014_000000538236_123,COCO_val2014_000000538236,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+124,COCO_val2014_000000278771_124,COCO_val2014_000000278771,Is there a person in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+125,COCO_val2014_000000574692_125,COCO_val2014_000000574692,Is there a bottle in the image?,yes,yes,1,0,"<answer>
+Yes",B0,None
+126,COCO_val2014_000000018150_126,COCO_val2014_000000018150,Is there a couch in the image?,yes,unparsed,0,1,"<think>Let's analyze the image step-by-step to determine if there is a couch:
+
+1. The image shows two people sitting on what appears to be a bed.
+2. There is a pizza slice being held by one of the individuals.
+3. The background includes a curtain and some furniture that might be a",B0,None
+127,COCO_val2014_000000559547_127,COCO_val2014_000000559547,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+128,COCO_val2014_000000384040_128,COCO_val2014_000000384040,Is there a dining table in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+129,COCO_val2014_000000279499_129,COCO_val2014_000000279499,Is there a bus in the image?,yes,yes,1,0,"Yes, there is a bus in the image. It is a large, modern city bus with a yellow license plate and various advertisements on its front.",B0,None
+130,COCO_val2014_000000167724_130,COCO_val2014_000000167724,Is there a bottle in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+131,COCO_val2014_000000454642_131,COCO_val2014_000000454642,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+132,COCO_val2014_000000100215_132,COCO_val2014_000000100215,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+133,COCO_val2014_000000041180_133,COCO_val2014_000000041180,Is there a person in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+134,COCO_val2014_000000115626_134,COCO_val2014_000000115626,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+135,COCO_val2014_000000349936_135,COCO_val2014_000000349936,Is there a person in the image?,no,no,1,0,There is no existence of any people in the image description.,B0,None
+136,COCO_val2014_000000288576_136,COCO_val2014_000000288576,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+137,COCO_val2014_000000433574_137,COCO_val2014_000000433574,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+138,COCO_val2014_000000555538_138,COCO_val2014_000000555538,Is there a sports ball in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+139,COCO_val2014_000000579277_139,COCO_val2014_000000579277,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+140,COCO_val2014_000000264155_140,COCO_val2014_000000264155,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+141,COCO_val2014_000000124930_141,COCO_val2014_000000124930,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+142,COCO_val2014_000000560064_142,COCO_val2014_000000560064,Is there a bench in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+143,COCO_val2014_000000120648_143,COCO_val2014_000000120648,Is there a suitcase in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+144,COCO_val2014_000000378751_144,COCO_val2014_000000378751,Is there a dining table in the image?,no,no,1,0,There is no existence of a dining table in the image description.,B0,None
+145,COCO_val2014_000000134075_145,COCO_val2014_000000134075,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+146,COCO_val2014_000000442809_146,COCO_val2014_000000442809,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+147,COCO_val2014_000000147165_147,COCO_val2014_000000147165,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The man is wearing a black shirt and a cap while working in what appears to be a kitchen or food preparation area.",B0,None
+148,COCO_val2014_000000390157_148,COCO_val2014_000000390157,Is there a wine glass in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+149,COCO_val2014_000000114941_149,COCO_val2014_000000114941,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+150,COCO_val2014_000000054025_150,COCO_val2014_000000054025,Is there a backpack in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+151,COCO_val2014_000000037900_151,COCO_val2014_000000037900,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+152,COCO_val2014_000000190788_152,COCO_val2014_000000190788,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+153,COCO_val2014_000000008749_153,COCO_val2014_000000008749,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+154,COCO_val2014_000000378873_154,COCO_val2014_000000378873,Is there a truck in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+155,COCO_val2014_000000218224_155,COCO_val2014_000000218224,Is there a person in the image?,no,no,1,0,There is no existence of any human figures or people in the image description.,B0,None
+156,COCO_val2014_000000427113_156,COCO_val2014_000000427113,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+157,COCO_val2014_000000235541_157,COCO_val2014_000000235541,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+158,COCO_val2014_000000514292_158,COCO_val2014_000000514292,Is there a teddy bear in the image?,yes,yes,1,0,"Yes, there is a teddy bear in the image.",B0,None
+159,COCO_val2014_000000372819_159,COCO_val2014_000000372819,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+160,COCO_val2014_000000366141_160,COCO_val2014_000000366141,Is there a person in the image?,no,no,1,0,<answer>No</answer>,B0,None
+161,COCO_val2014_000000388983_161,COCO_val2014_000000388983,Is there a sandwich in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+162,COCO_val2014_000000222118_162,COCO_val2014_000000222118,Is there a person in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+163,COCO_val2014_000000117527_163,COCO_val2014_000000117527,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+164,COCO_val2014_000000087435_164,COCO_val2014_000000087435,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+165,COCO_val2014_000000227204_165,COCO_val2014_000000227204,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+166,COCO_val2014_000000291936_166,COCO_val2014_000000291936,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+167,COCO_val2014_000000445200_167,COCO_val2014_000000445200,Is there a broccoli in the image?,yes,unparsed,0,1,"<think>Let's analyze the image step-by-step to determine if there is broccoli present:
+
+1. The image shows a table setting with various food items.
+2. There is a plate with several items on it, including what appears to be bread, carrots, and some vegetables.
+3. There is also a bowl",B0,None
+168,COCO_val2014_000000318209_168,COCO_val2014_000000318209,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+169,COCO_val2014_000000443240_169,COCO_val2014_000000443240,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+170,COCO_val2014_000000343401_170,COCO_val2014_000000343401,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+171,COCO_val2014_000000052689_171,COCO_val2014_000000052689,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+172,COCO_val2014_000000378873_172,COCO_val2014_000000378873,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+173,COCO_val2014_000000239130_173,COCO_val2014_000000239130,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+174,COCO_val2014_000000521643_174,COCO_val2014_000000521643,Is there a vase in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+175,COCO_val2014_000000390157_175,COCO_val2014_000000390157,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+176,COCO_val2014_000000079213_176,COCO_val2014_000000079213,Is there a couch in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+177,COCO_val2014_000000015738_177,COCO_val2014_000000015738,Is there a tennis racket in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+178,COCO_val2014_000000458338_178,COCO_val2014_000000458338,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+179,COCO_val2014_000000551881_179,COCO_val2014_000000551881,Is there a handbag in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+180,COCO_val2014_000000377951_180,COCO_val2014_000000377951,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+181,COCO_val2014_000000184338_181,COCO_val2014_000000184338,Is there a bed in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+182,COCO_val2014_000000131018_182,COCO_val2014_000000131018,Is there a scissors in the image?,yes,yes,1,0,"<think>Yes, there is a pair of scissors hanging on the wall near the sink. The scissors are positioned above the child and are part of the kitchen utensils that are visible in the image.</think>",B0,None
+183,COCO_val2014_000000539251_183,COCO_val2014_000000539251,Is there a sink in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+184,COCO_val2014_000000327038_184,COCO_val2014_000000327038,Is there a spoon in the image?,yes,no,0,0,There is no existence of a spoon in the image description.,B0,None
+185,COCO_val2014_000000011241_185,COCO_val2014_000000011241,Is there a bowl in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+186,COCO_val2014_000000270609_186,COCO_val2014_000000270609,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The child is holding a red cup to their mouth and appears to be drinking from it.",B0,None
+187,COCO_val2014_000000018918_187,COCO_val2014_000000018918,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+188,COCO_val2014_000000560064_188,COCO_val2014_000000560064,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+189,COCO_val2014_000000205206_189,COCO_val2014_000000205206,Is there a train in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+190,COCO_val2014_000000239444_190,COCO_val2014_000000239444,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The individual is wearing a black shirt and appears to be holding a pizza.",B0,None
+191,COCO_val2014_000000569839_191,COCO_val2014_000000569839,Is there a hot dog in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+192,COCO_val2014_000000023084_192,COCO_val2014_000000023084,Is there a tennis racket in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+193,COCO_val2014_000000265472_193,COCO_val2014_000000265472,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+194,COCO_val2014_000000303971_194,COCO_val2014_000000303971,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The individual is wearing a blue and white striped shirt and appears to be engaged in playing a video game on an old-fashioned console.",B0,None
+195,COCO_val2014_000000163814_195,COCO_val2014_000000163814,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+196,COCO_val2014_000000021327_196,COCO_val2014_000000021327,Is there a dining table in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+197,COCO_val2014_000000541783_197,COCO_val2014_000000541783,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+198,COCO_val2014_000000382617_198,COCO_val2014_000000382617,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+199,COCO_val2014_000000472143_199,COCO_val2014_000000472143,Is there a bowl in the image?,no,no,1,0,"<answer>
+no",B0,None
+200,COCO_val2014_000000318550_200,COCO_val2014_000000318550,Is there a person in the image?,no,no,1,0,<answer>No</answer>,B0,None
+201,COCO_val2014_000000277289_201,COCO_val2014_000000277289,Is there a person in the image?,no,no,1,0,There is no person in the image.,B0,None
+202,COCO_val2014_000000060213_202,COCO_val2014_000000060213,Is there a person in the image?,no,no,1,0,There is no person in the image.,B0,None
+203,COCO_val2014_000000123570_203,COCO_val2014_000000123570,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+204,COCO_val2014_000000294475_204,COCO_val2014_000000294475,Is there a dining table in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+205,COCO_val2014_000000239773_205,COCO_val2014_000000239773,Is there a sports ball in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+206,COCO_val2014_000000572260_206,COCO_val2014_000000572260,Is there an apple in the image?,yes,no,0,0,<answer>no</answer>,B0,None
+207,COCO_val2014_000000365317_207,COCO_val2014_000000365317,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+208,COCO_val2014_000000212241_208,COCO_val2014_000000212241,Is there a person in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+209,COCO_val2014_000000256906_209,COCO_val2014_000000256906,Is there a traffic light in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+210,COCO_val2014_000000318209_210,COCO_val2014_000000318209,Is there a sandwich in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+211,COCO_val2014_000000156282_211,COCO_val2014_000000156282,Is there a kite in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+212,COCO_val2014_000000017708_212,COCO_val2014_000000017708,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+213,COCO_val2014_000000311327_213,COCO_val2014_000000311327,Is there a handbag in the image?,yes,no,0,0,<answer>no</answer>,B0,None
+214,COCO_val2014_000000408757_214,COCO_val2014_000000408757,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. They are standing on the beach holding an umbrella and looking up at the kite flying above them.",B0,None
+215,COCO_val2014_000000277289_215,COCO_val2014_000000277289,Is there a bowl in the image?,yes,no,0,0,<answer>no</answer>,B0,None
+216,COCO_val2014_000000238029_216,COCO_val2014_000000238029,Is there a wine glass in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+217,COCO_val2014_000000564511_217,COCO_val2014_000000564511,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+218,COCO_val2014_000000091954_218,COCO_val2014_000000091954,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+219,COCO_val2014_000000279499_219,COCO_val2014_000000279499,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+220,COCO_val2014_000000211674_220,COCO_val2014_000000211674,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The bus driver is visible inside the bus.",B0,None
+221,COCO_val2014_000000011241_221,COCO_val2014_000000011241,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+222,COCO_val2014_000000485485_222,COCO_val2014_000000485485,Is there an elephant in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+223,COCO_val2014_000000323752_223,COCO_val2014_000000323752,Is there a sports ball in the image?,yes,yes,1,0,<answer>yes,B0,None
+224,COCO_val2014_000000554328_224,COCO_val2014_000000554328,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+225,COCO_val2014_000000204100_225,COCO_val2014_000000204100,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+226,COCO_val2014_000000327532_226,COCO_val2014_000000327532,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+227,COCO_val2014_000000399702_227,COCO_val2014_000000399702,Is there a cup in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+228,COCO_val2014_000000111817_228,COCO_val2014_000000111817,Is there a cake in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+229,COCO_val2014_000000312406_229,COCO_val2014_000000312406,Is there a banana in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+230,COCO_val2014_000000147165_230,COCO_val2014_000000147165,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+231,COCO_val2014_000000273450_231,COCO_val2014_000000273450,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+232,COCO_val2014_000000080022_232,COCO_val2014_000000080022,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+233,COCO_val2014_000000560744_233,COCO_val2014_000000560744,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+234,COCO_val2014_000000513136_234,COCO_val2014_000000513136,Is there a cup in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+235,COCO_val2014_000000575755_235,COCO_val2014_000000575755,Is there a broccoli in the image?,yes,no,0,0,There is no existence of broccoli in the image description.,B0,None
+236,COCO_val2014_000000575755_236,COCO_val2014_000000575755,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+237,COCO_val2014_000000211674_237,COCO_val2014_000000211674,Is there a potted plant in the image?,yes,no,0,0,<answer>no</answer>,B0,None
+238,COCO_val2014_000000516601_238,COCO_val2014_000000516601,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+239,COCO_val2014_000000069863_239,COCO_val2014_000000069863,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or person in the image description.,B0,None
+240,COCO_val2014_000000094944_240,COCO_val2014_000000094944,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. They are standing on a snowy slope with a snowboard attached to their feet.",B0,None
+241,COCO_val2014_000000093948_241,COCO_val2014_000000093948,Is there a person in the image?,no,no,1,0,There is no existence of any human figures or people in the image description.,B0,None
+242,COCO_val2014_000000018918_242,COCO_val2014_000000018918,Is there a sink in the image?,yes,unparsed,0,1,"<think>The image shows a kitchen with various appliances and utensils. There is no visible sink in the image. The kitchen appears to be equipped with a mixer, oven, and other cooking equipment, but a sink is not present.</think>",B0,None
+243,COCO_val2014_000000172342_243,COCO_val2014_000000172342,Is there a backpack in the image?,no,no,1,0,<answer>No</answer>,B0,None
+244,COCO_val2014_000000016451_244,COCO_val2014_000000016451,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+245,COCO_val2014_000000516916_245,COCO_val2014_000000516916,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+246,COCO_val2014_000000003845_246,COCO_val2014_000000003845,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or body part in the image description.,B0,None
+247,COCO_val2014_000000514292_247,COCO_val2014_000000514292,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+248,COCO_val2014_000000120792_248,COCO_val2014_000000120792,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+249,COCO_val2014_000000458325_249,COCO_val2014_000000458325,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+250,COCO_val2014_000000550691_250,COCO_val2014_000000550691,Is there a bus in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+251,COCO_val2014_000000299986_251,COCO_val2014_000000299986,Is there a bench in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+252,COCO_val2014_000000429913_252,COCO_val2014_000000429913,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+253,COCO_val2014_000000262736_253,COCO_val2014_000000262736,Is there a car in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+254,COCO_val2014_000000017379_254,COCO_val2014_000000017379,Is there a sink in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+255,COCO_val2014_000000454607_255,COCO_val2014_000000454607,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+256,COCO_val2014_000000050627_256,COCO_val2014_000000050627,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+257,COCO_val2014_000000246928_257,COCO_val2014_000000246928,Is there a bed in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+258,COCO_val2014_000000446651_258,COCO_val2014_000000446651,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is riding a motorcycle with a child on their back.",B0,None
+259,COCO_val2014_000000233521_259,COCO_val2014_000000233521,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+260,COCO_val2014_000000252135_260,COCO_val2014_000000252135,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The man is sitting on a couch and holding a Wii remote controller.",B0,None
+261,COCO_val2014_000000217397_261,COCO_val2014_000000217397,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+262,COCO_val2014_000000147289_262,COCO_val2014_000000147289,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+263,COCO_val2014_000000505933_263,COCO_val2014_000000505933,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+264,COCO_val2014_000000520524_264,COCO_val2014_000000520524,Is there a bicycle in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+265,COCO_val2014_000000038645_265,COCO_val2014_000000038645,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+266,COCO_val2014_000000327038_266,COCO_val2014_000000327038,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+267,COCO_val2014_000000233426_267,COCO_val2014_000000233426,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or person in the image description.,B0,None
+268,COCO_val2014_000000123570_268,COCO_val2014_000000123570,Is there an umbrella in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+269,COCO_val2014_000000263594_269,COCO_val2014_000000263594,Is there a truck in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+270,COCO_val2014_000000140983_270,COCO_val2014_000000140983,Is there a toothbrush in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+271,COCO_val2014_000000123017_271,COCO_val2014_000000123017,Is there a bowl in the image?,yes,yes,1,0,"<answer>
+Yes, there is a bowl in the image. It is placed on the wooden table along with other items such as a vase and some flowers.",B0,None
+272,COCO_val2014_000000113701_272,COCO_val2014_000000113701,Is there a chair in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+273,COCO_val2014_000000524979_273,COCO_val2014_000000524979,Is there a baseball glove in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+274,COCO_val2014_000000498374_274,COCO_val2014_000000498374,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+275,COCO_val2014_000000384970_275,COCO_val2014_000000384970,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+276,COCO_val2014_000000244455_276,COCO_val2014_000000244455,Is there a bicycle in the image?,yes,no,0,0,There is no existence of bicycles in the image description.,B0,None
+277,COCO_val2014_000000209290_277,COCO_val2014_000000209290,Is there a backpack in the image?,no,unparsed,0,1,"<think>
+The image shows a child sitting at a table with a plate of food and a drink. There is no backpack visible in the image.
+</think>
+<answer>
+No, there is no backpack in the image.",B0,None
+278,COCO_val2014_000000199959_278,COCO_val2014_000000199959,Is there a person in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+279,COCO_val2014_000000276693_279,COCO_val2014_000000276693,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+280,COCO_val2014_000000580294_280,COCO_val2014_000000580294,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+281,COCO_val2014_000000069196_281,COCO_val2014_000000069196,Is there a backpack in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+282,COCO_val2014_000000553992_282,COCO_val2014_000000553992,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+283,COCO_val2014_000000472143_283,COCO_val2014_000000472143,Is there a bird in the image?,yes,no,0,0,There is no existence of any birds in the image description.,B0,None
+284,COCO_val2014_000000332908_284,COCO_val2014_000000332908,Is there an oven in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+285,COCO_val2014_000000218224_285,COCO_val2014_000000218224,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+286,COCO_val2014_000000564336_286,COCO_val2014_000000564336,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+287,COCO_val2014_000000355342_287,COCO_val2014_000000355342,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+288,COCO_val2014_000000506483_288,COCO_val2014_000000506483,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+289,COCO_val2014_000000263594_289,COCO_val2014_000000263594,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+290,COCO_val2014_000000343401_290,COCO_val2014_000000343401,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+291,COCO_val2014_000000381895_291,COCO_val2014_000000381895,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+292,COCO_val2014_000000360600_292,COCO_val2014_000000360600,Is there a fork in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+293,COCO_val2014_000000236023_293,COCO_val2014_000000236023,Is there a bottle in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+294,COCO_val2014_000000267684_294,COCO_val2014_000000267684,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+295,COCO_val2014_000000156704_295,COCO_val2014_000000156704,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+296,COCO_val2014_000000256906_296,COCO_val2014_000000256906,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+297,COCO_val2014_000000477598_297,COCO_val2014_000000477598,Is there a dog in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+298,COCO_val2014_000000361430_298,COCO_val2014_000000361430,Is there a broccoli in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+299,COCO_val2014_000000142056_299,COCO_val2014_000000142056,Is there a sports ball in the image?,yes,no,0,0,There is no existence of a sports ball in the image description.,B0,None
+300,COCO_val2014_000000283412_300,COCO_val2014_000000283412,Is there a bed in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+301,COCO_val2014_000000327038_301,COCO_val2014_000000327038,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+302,COCO_val2014_000000336872_302,COCO_val2014_000000336872,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+303,COCO_val2014_000000239130_303,COCO_val2014_000000239130,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+304,COCO_val2014_000000170517_304,COCO_val2014_000000170517,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+305,COCO_val2014_000000038645_305,COCO_val2014_000000038645,Is there a potted plant in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+306,COCO_val2014_000000295377_306,COCO_val2014_000000295377,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+307,COCO_val2014_000000462805_307,COCO_val2014_000000462805,Is there a snowboard in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+308,COCO_val2014_000000124930_308,COCO_val2014_000000124930,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+309,COCO_val2014_000000123570_309,COCO_val2014_000000123570,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+310,COCO_val2014_000000348524_310,COCO_val2014_000000348524,Is there a skis in the image?,yes,no,0,0,There is no existence of skis in the image description.,B0,None
+311,COCO_val2014_000000511341_311,COCO_val2014_000000511341,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+312,COCO_val2014_000000528905_312,COCO_val2014_000000528905,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+313,COCO_val2014_000000516601_313,COCO_val2014_000000516601,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+314,COCO_val2014_000000230175_314,COCO_val2014_000000230175,Is there a car in the image?,no,no,1,0,There is no car present in the image.,B0,None
+315,COCO_val2014_000000205729_315,COCO_val2014_000000205729,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The image shows a group of skiers on a snowy mountain slope.",B0,None
+316,COCO_val2014_000000498759_316,COCO_val2014_000000498759,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+317,COCO_val2014_000000148766_317,COCO_val2014_000000148766,Is there a toilet in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+318,COCO_val2014_000000303652_318,COCO_val2014_000000303652,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+319,COCO_val2014_000000245642_319,COCO_val2014_000000245642,Is there a bicycle in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+320,COCO_val2014_000000184338_320,COCO_val2014_000000184338,Is there a chair in the image?,no,yes,0,0,<answer>Yes</answer>,B0,None
+321,COCO_val2014_000000382670_321,COCO_val2014_000000382670,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+322,COCO_val2014_000000031971_322,COCO_val2014_000000031971,Is there an orange in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+323,COCO_val2014_000000574692_323,COCO_val2014_000000574692,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+324,COCO_val2014_000000021645_324,COCO_val2014_000000021645,Is there a clock in the image?,yes,no,0,0,"<think>The image shows a living room with a fireplace, a couch, and a table. There is no clock visible in the image. </think> <answer>No</answer>",B0,None
+325,COCO_val2014_000000167110_325,COCO_val2014_000000167110,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is performing a skateboard trick on a ramp at a skate park.",B0,None
+326,COCO_val2014_000000016451_326,COCO_val2014_000000016451,Is there a handbag in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+327,COCO_val2014_000000427113_327,COCO_val2014_000000427113,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+328,COCO_val2014_000000446651_328,COCO_val2014_000000446651,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+329,COCO_val2014_000000372819_329,COCO_val2014_000000372819,Is there a dog in the image?,yes,yes,1,0,"Yes, there is a dog in the image. It appears to be running on the grassy field.",B0,None
+330,COCO_val2014_000000156282_330,COCO_val2014_000000156282,Is there an umbrella in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+331,COCO_val2014_000000278771_331,COCO_val2014_000000278771,Is there a sports ball in the image?,yes,unparsed,0,1,"<think>
+The image shows a baseball player in the middle of a swing with a bat, but there is no visible sports ball in the scene. The player appears to be in action, likely attempting to hit a ball that is not yet in view.
+</think>
+<answer>
+No, there is no sports ball",B0,None
+332,COCO_val2014_000000318550_332,COCO_val2014_000000318550,Is there a train in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+333,COCO_val2014_000000045685_333,COCO_val2014_000000045685,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+334,COCO_val2014_000000383185_334,COCO_val2014_000000383185,Is there a bowl in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+335,COCO_val2014_000000354398_335,COCO_val2014_000000354398,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+336,COCO_val2014_000000367528_336,COCO_val2014_000000367528,Is there a bowl in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+337,COCO_val2014_000000434179_337,COCO_val2014_000000434179,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+338,COCO_val2014_000000270609_338,COCO_val2014_000000270609,Is there a dining table in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+339,COCO_val2014_000000300876_339,COCO_val2014_000000300876,Is there a bowl in the image?,yes,yes,1,0,"<answer>
+Yes",B0,None
+340,COCO_val2014_000000114710_340,COCO_val2014_000000114710,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+341,COCO_val2014_000000353180_341,COCO_val2014_000000353180,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+342,COCO_val2014_000000114710_342,COCO_val2014_000000114710,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+343,COCO_val2014_000000553165_343,COCO_val2014_000000553165,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+344,COCO_val2014_000000460931_344,COCO_val2014_000000460931,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+345,COCO_val2014_000000198397_345,COCO_val2014_000000198397,Is there a chair in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+346,COCO_val2014_000000222118_346,COCO_val2014_000000222118,Is there a suitcase in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+347,COCO_val2014_000000390184_347,COCO_val2014_000000390184,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+348,COCO_val2014_000000091954_348,COCO_val2014_000000091954,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+349,COCO_val2014_000000097994_349,COCO_val2014_000000097994,Is there a laptop in the image?,yes,yes,1,0,"Yes, there is a laptop in the image. It is located on the left side of the desk and appears to be turned on with some text displayed on its screen.",B0,None
+350,COCO_val2014_000000333237_350,COCO_val2014_000000333237,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+351,COCO_val2014_000000318209_351,COCO_val2014_000000318209,Is there a chair in the image?,no,yes,0,0,"<think>Yes, there is a chair visible in the image. It appears to be part of the dining setup, likely behind the table where the food and beer are placed.</think>",B0,None
+352,COCO_val2014_000000564511_352,COCO_val2014_000000564511,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+353,COCO_val2014_000000304387_353,COCO_val2014_000000304387,Is there a surfboard in the image?,yes,no,0,0,<answer>no</answer>,B0,None
+354,COCO_val2014_000000505335_354,COCO_val2014_000000505335,Is there a bottle in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+355,COCO_val2014_000000376959_355,COCO_val2014_000000376959,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+356,COCO_val2014_000000084410_356,COCO_val2014_000000084410,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+357,COCO_val2014_000000574454_357,COCO_val2014_000000574454,Is there a kite in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+358,COCO_val2014_000000309371_358,COCO_val2014_000000309371,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+359,COCO_val2014_000000372819_359,COCO_val2014_000000372819,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. They are sitting on a bench at the top right corner of the picture.",B0,None
+360,COCO_val2014_000000210789_360,COCO_val2014_000000210789,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+361,COCO_val2014_000000564336_361,COCO_val2014_000000564336,Is there a handbag in the image?,no,yes,0,0,<answer>Yes</answer>,B0,None
+362,COCO_val2014_000000501294_362,COCO_val2014_000000501294,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+363,COCO_val2014_000000500257_363,COCO_val2014_000000500257,Is there a backpack in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+364,COCO_val2014_000000200583_364,COCO_val2014_000000200583,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or body part in the image description.,B0,None
+365,COCO_val2014_000000102439_365,COCO_val2014_000000102439,Is there a person in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+366,COCO_val2014_000000080022_366,COCO_val2014_000000080022,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+367,COCO_val2014_000000514248_367,COCO_val2014_000000514248,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+368,COCO_val2014_000000262736_368,COCO_val2014_000000262736,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+369,COCO_val2014_000000209755_369,COCO_val2014_000000209755,Is there a bowl in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+370,COCO_val2014_000000463542_370,COCO_val2014_000000463542,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The image shows a snowy slope with multiple skiers and snowboarders descending the hill.",B0,None
+371,COCO_val2014_000000196462_371,COCO_val2014_000000196462,Is there a cup in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+372,COCO_val2014_000000431615_372,COCO_val2014_000000431615,Is there a chair in the image?,no,no,1,0,<answer>no,B0,None
+373,COCO_val2014_000000021645_373,COCO_val2014_000000021645,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+374,COCO_val2014_000000377401_374,COCO_val2014_000000377401,Is there a person in the image?,no,no,1,0,<answer>No</answer>,B0,None
+375,COCO_val2014_000000226097_375,COCO_val2014_000000226097,Is there a spoon in the image?,yes,no,0,0,<think>There is no spoon visible in the image. The only utensil mentioned is a spatula hanging on the wall above the stove.</think>,B0,None
+376,COCO_val2014_000000337502_376,COCO_val2014_000000337502,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or presence in the image description.,B0,None
+377,COCO_val2014_000000551881_377,COCO_val2014_000000551881,Is there a person in the image?,no,no,1,0,<answer>No</answer>,B0,None
+378,COCO_val2014_000000303534_378,COCO_val2014_000000303534,Is there a chair in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+379,COCO_val2014_000000384040_379,COCO_val2014_000000384040,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or body part in the image description.,B0,None
+380,COCO_val2014_000000318204_380,COCO_val2014_000000318204,Is there a sheep in the image?,yes,no,0,0,<answer>no</answer>,B0,None
+381,COCO_val2014_000000391735_381,COCO_val2014_000000391735,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. They are sitting on the sidewalk in front of a yellow structure.",B0,None
+382,COCO_val2014_000000360600_382,COCO_val2014_000000360600,Is there a knife in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+383,COCO_val2014_000000198312_383,COCO_val2014_000000198312,Is there a bowl in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+384,COCO_val2014_000000044993_384,COCO_val2014_000000044993,Is there a bowl in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+385,COCO_val2014_000000098493_385,COCO_val2014_000000098493,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+386,COCO_val2014_000000468934_386,COCO_val2014_000000468934,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+387,COCO_val2014_000000205729_387,COCO_val2014_000000205729,Is there a skis in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+388,COCO_val2014_000000278771_388,COCO_val2014_000000278771,Is there a bottle in the image?,yes,yes,1,0,"<answer>
+Yes, there is a bottle in the image. It is located near the top left corner of the image, close to the fence.",B0,None
+389,COCO_val2014_000000467887_389,COCO_val2014_000000467887,Is there a couch in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+390,COCO_val2014_000000263594_390,COCO_val2014_000000263594,Is there a person in the image?,no,unparsed,0,1,"<think>The image shows a white sedan parked on the side of a street with a bird standing near it. There is no visible person in the image. The presence or absence of people can be determined by looking for human figures, which are not present here.</think>",B0,None
+391,COCO_val2014_000000534121_391,COCO_val2014_000000534121,Is there a couch in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+392,COCO_val2014_000000286342_392,COCO_val2014_000000286342,Is there a laptop in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+393,COCO_val2014_000000069189_393,COCO_val2014_000000069189,Is there a handbag in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+394,COCO_val2014_000000325347_394,COCO_val2014_000000325347,Is there a backpack in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+395,COCO_val2014_000000237767_395,COCO_val2014_000000237767,Is there a remote in the image?,yes,yes,1,0,"<answer>
+Yes",B0,None
+396,COCO_val2014_000000079213_396,COCO_val2014_000000079213,Is there a chair in the image?,no,yes,0,0,<answer>Yes</answer>,B0,None
+397,COCO_val2014_000000147165_397,COCO_val2014_000000147165,Is there a spoon in the image?,yes,yes,1,0,"<think>The man is using a spoon to stir something in the blender. The spoon is visible in his hand and is being used to mix the contents of the blender. Therefore, yes, there is a spoon in the image.
+</think>
+<answer>Yes</answer>",B0,None
+398,COCO_val2014_000000147289_398,COCO_val2014_000000147289,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+399,COCO_val2014_000000189694_399,COCO_val2014_000000189694,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+400,COCO_val2014_000000214244_400,COCO_val2014_000000214244,Is there a skis in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+401,COCO_val2014_000000553992_401,COCO_val2014_000000553992,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+402,COCO_val2014_000000575355_402,COCO_val2014_000000575355,Is there a chair in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+403,COCO_val2014_000000265472_403,COCO_val2014_000000265472,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+404,COCO_val2014_000000156282_404,COCO_val2014_000000156282,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+405,COCO_val2014_000000224155_405,COCO_val2014_000000224155,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+406,COCO_val2014_000000363908_406,COCO_val2014_000000363908,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+407,COCO_val2014_000000190185_407,COCO_val2014_000000190185,Is there a dog in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+408,COCO_val2014_000000368541_408,COCO_val2014_000000368541,Is there a dining table in the image?,no,no,1,0,There is no existence of a dining table in the image description.,B0,None
+409,COCO_val2014_000000205729_409,COCO_val2014_000000205729,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+410,COCO_val2014_000000148766_410,COCO_val2014_000000148766,Is there a vase in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+411,COCO_val2014_000000178078_411,COCO_val2014_000000178078,Is there a bicycle in the image?,yes,no,0,0,There is no existence of a bicycle in the image description.,B0,None
+412,COCO_val2014_000000327532_412,COCO_val2014_000000327532,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+413,COCO_val2014_000000299074_413,COCO_val2014_000000299074,Is there a cell phone in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+414,COCO_val2014_000000405762_414,COCO_val2014_000000405762,Is there a car in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+415,COCO_val2014_000000172648_415,COCO_val2014_000000172648,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is wearing a high-visibility vest and appears to be working near a van.",B0,None
+416,COCO_val2014_000000327532_416,COCO_val2014_000000327532,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+417,COCO_val2014_000000034773_417,COCO_val2014_000000034773,Is there a person in the image?,no,no,1,0,There is no existence of any human figure in the image description.,B0,None
+418,COCO_val2014_000000472143_418,COCO_val2014_000000472143,Is there a cup in the image?,no,no,1,0,"<answer>
+no",B0,None
+419,COCO_val2014_000000011241_419,COCO_val2014_000000011241,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+420,COCO_val2014_000000429706_420,COCO_val2014_000000429706,Is there a person in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+421,COCO_val2014_000000199764_421,COCO_val2014_000000199764,Is there a bottle in the image?,no,no,1,0,<answer>No</answer>,B0,None
+422,COCO_val2014_000000301575_422,COCO_val2014_000000301575,Is there a couch in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+423,COCO_val2014_000000564511_423,COCO_val2014_000000564511,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The man is standing in the kitchen, holding a pizza on a tray.",B0,None
+424,COCO_val2014_000000354229_424,COCO_val2014_000000354229,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+425,COCO_val2014_000000063953_425,COCO_val2014_000000063953,Is there a bicycle in the image?,yes,yes,1,0,"<think>Yes, there is a bicycle in the image. It is located on the left side of the scene, near the bottom edge. The bicycle appears to be parked and is positioned parallel to the curb.</think>
+<answer>Yes</answer>",B0,None
+426,COCO_val2014_000000431615_426,COCO_val2014_000000431615,Is there a boat in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+427,COCO_val2014_000000308907_427,COCO_val2014_000000308907,Is there a traffic light in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+428,COCO_val2014_000000231589_428,COCO_val2014_000000231589,Is there a dining table in the image?,no,no,1,0,There is no existence of a dining table in the image description.,B0,None
+429,COCO_val2014_000000227227_429,COCO_val2014_000000227227,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+430,COCO_val2014_000000328301_430,COCO_val2014_000000328301,Is there a boat in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+431,COCO_val2014_000000170365_431,COCO_val2014_000000170365,Is there a toilet in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+432,COCO_val2014_000000433574_432,COCO_val2014_000000433574,Is there a couch in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+433,COCO_val2014_000000281028_433,COCO_val2014_000000281028,Is there a chair in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+434,COCO_val2014_000000384040_434,COCO_val2014_000000384040,Is there a knife in the image?,yes,unparsed,0,1,"<think>The image shows a plate with an omelette and a piece of bread on it. There is no visible knife in the image. The utensils present are likely to be a fork and a knife, but they are not clearly identifiable as such from the given information.</think>",B0,None
+435,COCO_val2014_000000246928_435,COCO_val2014_000000246928,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+436,COCO_val2014_000000569839_436,COCO_val2014_000000569839,Is there a bottle in the image?,no,no,1,0,<answer>No</answer>,B0,None
+437,COCO_val2014_000000018150_437,COCO_val2014_000000018150,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+438,COCO_val2014_000000087435_438,COCO_val2014_000000087435,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+439,COCO_val2014_000000239773_439,COCO_val2014_000000239773,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+440,COCO_val2014_000000355776_440,COCO_val2014_000000355776,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is a young child standing on a small stool or step stool.",B0,None
+441,COCO_val2014_000000124629_441,COCO_val2014_000000124629,Is there a sports ball in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+442,COCO_val2014_000000233521_442,COCO_val2014_000000233521,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The woman is holding a baby while sitting on a couch.",B0,None
+443,COCO_val2014_000000465418_443,COCO_val2014_000000465418,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+444,COCO_val2014_000000201148_444,COCO_val2014_000000201148,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+445,COCO_val2014_000000217397_445,COCO_val2014_000000217397,Is there a bottle in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+446,COCO_val2014_000000092624_446,COCO_val2014_000000092624,Is there a cow in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+447,COCO_val2014_000000105732_447,COCO_val2014_000000105732,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+448,COCO_val2014_000000115626_448,COCO_val2014_000000115626,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+449,COCO_val2014_000000052689_449,COCO_val2014_000000052689,Is there a skis in the image?,yes,yes,1,0,"<answer>
+Yes, there is a skis in the image. The skier in mid-air has their skis visible beneath them as they perform the jump.",B0,None
+450,COCO_val2014_000000477598_450,COCO_val2014_000000477598,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+451,COCO_val2014_000000445200_451,COCO_val2014_000000445200,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+452,COCO_val2014_000000443240_452,COCO_val2014_000000443240,Is there a tv in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+453,COCO_val2014_000000516916_453,COCO_val2014_000000516916,Is there a laptop in the image?,yes,yes,1,0,"Yes, there is a laptop in the image. It is located on the right side of the desk, next to another laptop and a telephone.",B0,None
+454,COCO_val2014_000000105732_454,COCO_val2014_000000105732,Is there a skis in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+455,COCO_val2014_000000031773_455,COCO_val2014_000000031773,Is there a tv in the image?,yes,no,0,0,<answer>no</answer>,B0,None
+456,COCO_val2014_000000474741_456,COCO_val2014_000000474741,Is there a clock in the image?,yes,no,0,0,There is no existence of a clock in the image description.,B0,None
+457,COCO_val2014_000000199122_457,COCO_val2014_000000199122,Is there a baseball glove in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+458,COCO_val2014_000000365317_458,COCO_val2014_000000365317,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+459,COCO_val2014_000000431615_459,COCO_val2014_000000431615,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+460,COCO_val2014_000000443240_460,COCO_val2014_000000443240,Is there a couch in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+461,COCO_val2014_000000224155_461,COCO_val2014_000000224155,Is there a cell phone in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+462,COCO_val2014_000000125524_462,COCO_val2014_000000125524,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person visible in the background of the image. The person appears to be walking on the sidewalk.",B0,None
+463,COCO_val2014_000000353180_463,COCO_val2014_000000353180,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+464,COCO_val2014_000000031971_464,COCO_val2014_000000031971,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+465,COCO_val2014_000000544456_465,COCO_val2014_000000544456,Is there a backpack in the image?,yes,yes,1,0,"<answer>
+Yes</answer>",B0,None
+466,COCO_val2014_000000054025_466,COCO_val2014_000000054025,Is there a traffic light in the image?,yes,yes,1,0,"<answer>
+Yes, there is a traffic light in the image. It is located on the right side of the image, near the top edge, and appears to be red.",B0,None
+467,COCO_val2014_000000376959_467,COCO_val2014_000000376959,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+468,COCO_val2014_000000198397_468,COCO_val2014_000000198397,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+469,COCO_val2014_000000236370_469,COCO_val2014_000000236370,Is there a book in the image?,yes,yes,1,0,"<answer>
+Yes, there is a book in the image. It is located on a shelf in the background of the room where the wedding ceremony is taking place.",B0,None
+470,COCO_val2014_000000224155_470,COCO_val2014_000000224155,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+471,COCO_val2014_000000333756_471,COCO_val2014_000000333756,Is there a sports ball in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+472,COCO_val2014_000000081336_472,COCO_val2014_000000081336,Is there a truck in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+473,COCO_val2014_000000235203_473,COCO_val2014_000000235203,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+474,COCO_val2014_000000377951_474,COCO_val2014_000000377951,Is there a bottle in the image?,no,no,1,0,There is no existence of a bottle in the image description.,B0,None
+475,COCO_val2014_000000539251_475,COCO_val2014_000000539251,Is there a potted plant in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+476,COCO_val2014_000000061507_476,COCO_val2014_000000061507,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+477,COCO_val2014_000000188958_477,COCO_val2014_000000188958,Is there a skis in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+478,COCO_val2014_000000042685_478,COCO_val2014_000000042685,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+479,COCO_val2014_000000172648_479,COCO_val2014_000000172648,Is there a truck in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+480,COCO_val2014_000000350898_480,COCO_val2014_000000350898,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+481,COCO_val2014_000000265472_481,COCO_val2014_000000265472,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or person in the image description.,B0,None
+482,COCO_val2014_000000497599_482,COCO_val2014_000000497599,Is there a bottle in the image?,no,no,1,0,<answer>No</answer>,B0,None
+483,COCO_val2014_000000197219_483,COCO_val2014_000000197219,Is there a bottle in the image?,no,no,1,0,<answer>No</answer>,B0,None
+484,COCO_val2014_000000227227_484,COCO_val2014_000000227227,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+485,COCO_val2014_000000500473_485,COCO_val2014_000000500473,Is there a broccoli in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+486,COCO_val2014_000000037900_486,COCO_val2014_000000037900,Is there a backpack in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+487,COCO_val2014_000000210789_487,COCO_val2014_000000210789,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+488,COCO_val2014_000000500473_488,COCO_val2014_000000500473,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+489,COCO_val2014_000000354088_489,COCO_val2014_000000354088,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+490,COCO_val2014_000000539251_490,COCO_val2014_000000539251,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+491,COCO_val2014_000000304819_491,COCO_val2014_000000304819,Is there a laptop in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+492,COCO_val2014_000000015338_492,COCO_val2014_000000015338,Is there a truck in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+493,COCO_val2014_000000370900_493,COCO_val2014_000000370900,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+494,COCO_val2014_000000102439_494,COCO_val2014_000000102439,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+495,COCO_val2014_000000381195_495,COCO_val2014_000000381195,Is there a chair in the image?,no,no,1,0,There is no existence of any furniture or chairs in the image description.,B0,None
+496,COCO_val2014_000000246145_496,COCO_val2014_000000246145,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+497,COCO_val2014_000000007320_497,COCO_val2014_000000007320,Is there a tv in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+498,COCO_val2014_000000482476_498,COCO_val2014_000000482476,Is there a remote in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+499,COCO_val2014_000000079213_499,COCO_val2014_000000079213,Is there a remote in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+500,COCO_val2014_000000265472_500,COCO_val2014_000000265472,Is there a banana in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+501,COCO_val2014_000000163575_501,COCO_val2014_000000163575,Is there a bed in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+502,COCO_val2014_000000052689_502,COCO_val2014_000000052689,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+503,COCO_val2014_000000553992_503,COCO_val2014_000000553992,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+504,COCO_val2014_000000238029_504,COCO_val2014_000000238029,Is there a cup in the image?,no,yes,0,0,<answer>Yes</answer>,B0,None
+505,COCO_val2014_000000098493_505,COCO_val2014_000000098493,Is there a clock in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+506,COCO_val2014_000000477598_506,COCO_val2014_000000477598,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+507,COCO_val2014_000000280734_507,COCO_val2014_000000280734,Is there a dining table in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+508,COCO_val2014_000000190185_508,COCO_val2014_000000190185,Is there a bowl in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+509,COCO_val2014_000000388237_509,COCO_val2014_000000388237,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+510,COCO_val2014_000000008749_510,COCO_val2014_000000008749,Is there a dining table in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+511,COCO_val2014_000000196462_511,COCO_val2014_000000196462,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or body parts in the image description.,B0,None
+512,COCO_val2014_000000283168_512,COCO_val2014_000000283168,Is there a fork in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+513,COCO_val2014_000000044993_513,COCO_val2014_000000044993,Is there a banana in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+514,COCO_val2014_000000529668_514,COCO_val2014_000000529668,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+515,COCO_val2014_000000257327_515,COCO_val2014_000000257327,Is there a toilet in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+516,COCO_val2014_000000210789_516,COCO_val2014_000000210789,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+517,COCO_val2014_000000501898_517,COCO_val2014_000000501898,Is there a person in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+518,COCO_val2014_000000579415_518,COCO_val2014_000000579415,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+519,COCO_val2014_000000333237_519,COCO_val2014_000000333237,Is there a dining table in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+520,COCO_val2014_000000372819_520,COCO_val2014_000000372819,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+521,COCO_val2014_000000514248_521,COCO_val2014_000000514248,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+522,COCO_val2014_000000377879_522,COCO_val2014_000000377879,Is there a person in the image?,no,unparsed,0,1,"Let's approach this step-by-step:
+
+1. First, I need to carefully examine the entire image for any signs of human presence.
+
+2. The image shows a large military vehicle, possibly an armored tank or similar type of military equipment, parked behind a fence.
+
+3. There is no visible human figure in the image",B0,None
+523,COCO_val2014_000000505542_523,COCO_val2014_000000505542,Is there a train in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+524,COCO_val2014_000000080022_524,COCO_val2014_000000080022,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+525,COCO_val2014_000000288639_525,COCO_val2014_000000288639,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+526,COCO_val2014_000000408757_526,COCO_val2014_000000408757,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+527,COCO_val2014_000000198397_527,COCO_val2014_000000198397,Is there a sports ball in the image?,yes,unparsed,0,1,"<think>
+The image shows a tennis player in mid-swing with a tennis racket and a tennis ball visible in the air. The player is wearing a white outfit and appears to be in action on a tennis court.
+</think>
+<answer>
+Yes, there is a sports ball in the image. It is a",B0,None
+528,COCO_val2014_000000300368_528,COCO_val2014_000000300368,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+529,COCO_val2014_000000318550_529,COCO_val2014_000000318550,Is there a traffic light in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+530,COCO_val2014_000000279499_530,COCO_val2014_000000279499,Is there a person in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+531,COCO_val2014_000000156704_531,COCO_val2014_000000156704,Is there a dining table in the image?,no,no,1,0,There is no existence of a dining table in the image description.,B0,None
+532,COCO_val2014_000000280810_532,COCO_val2014_000000280810,Is there a fork in the image?,yes,no,0,0,"<think>The image shows a plate of food with broccoli and carrots, but it does not show any utensils like a fork. Therefore, I cannot confirm if there is a fork present in the image.
+</think> <answer>No, there is no fork in the image.</answer>",B0,None
+533,COCO_val2014_000000327771_533,COCO_val2014_000000327771,Is there a vase in the image?,yes,unparsed,0,1,"<think>
+The instruction asks if there is a vase in the image. However, the image description does not mention any vase. Therefore, it is not present in the image.
+</think>
+<answer>
+No, there is no vase in the image.",B0,None
+534,COCO_val2014_000000378873_534,COCO_val2014_000000378873,Is there a car in the image?,no,yes,0,0,<answer>yes</answer>,B0,None
+535,COCO_val2014_000000031971_535,COCO_val2014_000000031971,Is there a person in the image?,no,no,1,0,<answer>No</answer>,B0,None
+536,COCO_val2014_000000007320_536,COCO_val2014_000000007320,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is holding a Wii remote control in front of a television screen displaying a video game.",B0,None
+537,COCO_val2014_000000551881_537,COCO_val2014_000000551881,Is there a potted plant in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+538,COCO_val2014_000000183965_538,COCO_val2014_000000183965,Is there a sandwich in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+539,COCO_val2014_000000190185_539,COCO_val2014_000000190185,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or person in the image description.,B0,None
+540,COCO_val2014_000000013348_540,COCO_val2014_000000013348,Is there an airplane in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+541,COCO_val2014_000000299074_541,COCO_val2014_000000299074,Is there a person in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+542,COCO_val2014_000000060213_542,COCO_val2014_000000060213,Is there a bed in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+543,COCO_val2014_000000249715_543,COCO_val2014_000000249715,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+544,COCO_val2014_000000277289_544,COCO_val2014_000000277289,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+545,COCO_val2014_000000236370_545,COCO_val2014_000000236370,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+546,COCO_val2014_000000188958_546,COCO_val2014_000000188958,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+547,COCO_val2014_000000031773_547,COCO_val2014_000000031773,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+548,COCO_val2014_000000236023_548,COCO_val2014_000000236023,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+549,COCO_val2014_000000115626_549,COCO_val2014_000000115626,Is there a parking meter in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+550,COCO_val2014_000000203479_550,COCO_val2014_000000203479,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+551,COCO_val2014_000000100238_551,COCO_val2014_000000100238,Is there a bottle in the image?,yes,yes,1,0,"<answer>
+Yes",B0,None
+552,COCO_val2014_000000044993_552,COCO_val2014_000000044993,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or body in the image description.,B0,None
+553,COCO_val2014_000000237767_553,COCO_val2014_000000237767,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+554,COCO_val2014_000000365317_554,COCO_val2014_000000365317,Is there a person in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+555,COCO_val2014_000000348524_555,COCO_val2014_000000348524,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+556,COCO_val2014_000000081336_556,COCO_val2014_000000081336,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+557,COCO_val2014_000000553165_557,COCO_val2014_000000553165,Is there a person in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+558,COCO_val2014_000000111817_558,COCO_val2014_000000111817,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+559,COCO_val2014_000000102906_559,COCO_val2014_000000102906,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+560,COCO_val2014_000000079213_560,COCO_val2014_000000079213,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+561,COCO_val2014_000000083275_561,COCO_val2014_000000083275,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is a baseball player who is at bat, holding a baseball bat and wearing a helmet.",B0,None
+562,COCO_val2014_000000246999_562,COCO_val2014_000000246999,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+563,COCO_val2014_000000167110_563,COCO_val2014_000000167110,Is there a skateboard in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+564,COCO_val2014_000000093946_564,COCO_val2014_000000093946,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+565,COCO_val2014_000000273450_565,COCO_val2014_000000273450,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+566,COCO_val2014_000000498100_566,COCO_val2014_000000498100,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+567,COCO_val2014_000000218224_567,COCO_val2014_000000218224,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+568,COCO_val2014_000000463542_568,COCO_val2014_000000463542,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+569,COCO_val2014_000000554002_569,COCO_val2014_000000554002,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+570,COCO_val2014_000000442809_570,COCO_val2014_000000442809,Is there a cake in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+571,COCO_val2014_000000190185_571,COCO_val2014_000000190185,Is there a sandwich in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+572,COCO_val2014_000000429706_572,COCO_val2014_000000429706,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+573,COCO_val2014_000000316700_573,COCO_val2014_000000316700,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+574,COCO_val2014_000000076416_574,COCO_val2014_000000076416,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+575,COCO_val2014_000000397705_575,COCO_val2014_000000397705,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+576,COCO_val2014_000000293564_576,COCO_val2014_000000293564,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is wearing a pink shirt and a yellow hat, holding a surfboard.",B0,None
+577,COCO_val2014_000000424585_577,COCO_val2014_000000424585,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+578,COCO_val2014_000000279499_578,COCO_val2014_000000279499,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+579,COCO_val2014_000000167724_579,COCO_val2014_000000167724,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+580,COCO_val2014_000000579231_580,COCO_val2014_000000579231,Is there a dining table in the image?,no,unparsed,0,1,"Let's approach this step-by-step:
+
+1. First, we need to identify what objects are present in the image.
+   - There is a baseball player holding a bat.
+   - There is a catcher behind the batter.
+   - There is an umpire behind the catcher.
+
+2. Now, let's consider what",B0,None
+581,COCO_val2014_000000209290_581,COCO_val2014_000000209290,Is there a dining table in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+582,COCO_val2014_000000384970_582,COCO_val2014_000000384970,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+583,COCO_val2014_000000301575_583,COCO_val2014_000000301575,Is there a person in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+584,COCO_val2014_000000515904_584,COCO_val2014_000000515904,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+585,COCO_val2014_000000094501_585,COCO_val2014_000000094501,Is there a cake in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+586,COCO_val2014_000000405740_586,COCO_val2014_000000405740,Is there a wine glass in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+587,COCO_val2014_000000565941_587,COCO_val2014_000000565941,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is wearing a light blue shirt and green pants, bending over to pick up a small cake from a table.",B0,None
+588,COCO_val2014_000000526321_588,COCO_val2014_000000526321,Is there a dining table in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+589,COCO_val2014_000000203479_589,COCO_val2014_000000203479,Is there a bottle in the image?,no,no,1,0,<answer>No</answer>,B0,None
+590,COCO_val2014_000000200583_590,COCO_val2014_000000200583,Is there a bench in the image?,yes,no,0,0,<answer>no</answer>,B0,None
+591,COCO_val2014_000000379404_591,COCO_val2014_000000379404,Is there a banana in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+592,COCO_val2014_000000343967_592,COCO_val2014_000000343967,Is there a person in the image?,no,no,1,0,<answer>No</answer>,B0,None
+593,COCO_val2014_000000240434_593,COCO_val2014_000000240434,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+594,COCO_val2014_000000280810_594,COCO_val2014_000000280810,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or body part in the image description.,B0,None
+595,COCO_val2014_000000196053_595,COCO_val2014_000000196053,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is a woman playing tennis on a court.",B0,None
+596,COCO_val2014_000000401398_596,COCO_val2014_000000401398,Is there a vase in the image?,yes,no,0,0,<answer>no,B0,None
+597,COCO_val2014_000000580294_597,COCO_val2014_000000580294,Is there a bowl in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+598,COCO_val2014_000000408757_598,COCO_val2014_000000408757,Is there an umbrella in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+599,COCO_val2014_000000424642_599,COCO_val2014_000000424642,Is there a bottle in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+600,COCO_val2014_000000175437_600,COCO_val2014_000000175437,Is there a dining table in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+601,COCO_val2014_000000122962_601,COCO_val2014_000000122962,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+602,COCO_val2014_000000252911_602,COCO_val2014_000000252911,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+603,COCO_val2014_000000227204_603,COCO_val2014_000000227204,Is there a banana in the image?,yes,yes,1,0,<answer>yes,B0,None
+604,COCO_val2014_000000061507_604,COCO_val2014_000000061507,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+605,COCO_val2014_000000542145_605,COCO_val2014_000000542145,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+606,COCO_val2014_000000091954_606,COCO_val2014_000000091954,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+607,COCO_val2014_000000550691_607,COCO_val2014_000000550691,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+608,COCO_val2014_000000462805_608,COCO_val2014_000000462805,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+609,COCO_val2014_000000117527_609,COCO_val2014_000000117527,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+610,COCO_val2014_000000375909_610,COCO_val2014_000000375909,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+611,COCO_val2014_000000249715_611,COCO_val2014_000000249715,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is standing and appears to be engaged in an activity, possibly playing a video game or using some interactive equipment.",B0,None
+612,COCO_val2014_000000297078_612,COCO_val2014_000000297078,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+613,COCO_val2014_000000493753_613,COCO_val2014_000000493753,Is there a laptop in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+614,COCO_val2014_000000489728_614,COCO_val2014_000000489728,Is there a bowl in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+615,COCO_val2014_000000436127_615,COCO_val2014_000000436127,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+616,COCO_val2014_000000550514_616,COCO_val2014_000000550514,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+617,COCO_val2014_000000526321_617,COCO_val2014_000000526321,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+618,COCO_val2014_000000454607_618,COCO_val2014_000000454607,Is there a person in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+619,COCO_val2014_000000394535_619,COCO_val2014_000000394535,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+620,COCO_val2014_000000429913_620,COCO_val2014_000000429913,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+621,COCO_val2014_000000214421_621,COCO_val2014_000000214421,Is there a potted plant in the image?,yes,yes,1,0,"<think>Yes, there is a potted plant visible in the image. It is located on a table behind the man and woman, positioned to the left of the television screen. The plant appears to be a small, leafy green plant that adds a touch of nature to the indoor setting.</think>
+<answer",B0,None
+622,COCO_val2014_000000313034_622,COCO_val2014_000000313034,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+623,COCO_val2014_000000332908_623,COCO_val2014_000000332908,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+624,COCO_val2014_000000418471_624,COCO_val2014_000000418471,Is there a backpack in the image?,no,no,1,0,"<think>There is no mention of a backpack in the image description. The focus is on the pizza and the people standing behind the counter. Therefore, it's not possible to determine if there is a backpack based on the given information.</think>",B0,None
+625,COCO_val2014_000000331366_625,COCO_val2014_000000331366,Is there a bicycle in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+626,COCO_val2014_000000123570_626,COCO_val2014_000000123570,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+627,COCO_val2014_000000387098_627,COCO_val2014_000000387098,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or person in the image description.,B0,None
+628,COCO_val2014_000000200583_628,COCO_val2014_000000200583,Is there a boat in the image?,yes,no,0,0,There is no existence of a boat in the image description.,B0,None
+629,COCO_val2014_000000454607_629,COCO_val2014_000000454607,Is there a cell phone in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+630,COCO_val2014_000000065001_630,COCO_val2014_000000065001,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+631,COCO_val2014_000000115636_631,COCO_val2014_000000115636,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+632,COCO_val2014_000000197219_632,COCO_val2014_000000197219,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+633,COCO_val2014_000000533201_633,COCO_val2014_000000533201,Is there a person in the image?,yes,no,0,0,There is no existence of any people in the image description.,B0,None
+634,COCO_val2014_000000015738_634,COCO_val2014_000000015738,Is there a sports ball in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+635,COCO_val2014_000000458338_635,COCO_val2014_000000458338,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+636,COCO_val2014_000000465418_636,COCO_val2014_000000465418,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+637,COCO_val2014_000000246999_637,COCO_val2014_000000246999,Is there a couch in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+638,COCO_val2014_000000348524_638,COCO_val2014_000000348524,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is sitting on the snow with their snowboard attached to their feet.",B0,None
+639,COCO_val2014_000000463522_639,COCO_val2014_000000463522,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+640,COCO_val2014_000000467887_640,COCO_val2014_000000467887,Is there a mouse in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+641,COCO_val2014_000000087435_641,COCO_val2014_000000087435,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+642,COCO_val2014_000000429109_642,COCO_val2014_000000429109,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+643,COCO_val2014_000000240434_643,COCO_val2014_000000240434,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+644,COCO_val2014_000000536073_644,COCO_val2014_000000536073,Is there a person in the image?,no,no,1,0,There is no person in the image.,B0,None
+645,COCO_val2014_000000287305_645,COCO_val2014_000000287305,Is there a person in the image?,yes,no,0,0,There is no person visible in the image.,B0,None
+646,COCO_val2014_000000199764_646,COCO_val2014_000000199764,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+647,COCO_val2014_000000013348_647,COCO_val2014_000000013348,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+648,COCO_val2014_000000370900_648,COCO_val2014_000000370900,Is there a person in the image?,no,no,1,0,There is no person in the image.,B0,None
+649,COCO_val2014_000000093948_649,COCO_val2014_000000093948,Is there a mouse in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+650,COCO_val2014_000000378751_650,COCO_val2014_000000378751,Is there a remote in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+651,COCO_val2014_000000520524_651,COCO_val2014_000000520524,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or body in the image description.,B0,None
+652,COCO_val2014_000000574790_652,COCO_val2014_000000574790,Is there a car in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+653,COCO_val2014_000000233521_653,COCO_val2014_000000233521,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+654,COCO_val2014_000000388983_654,COCO_val2014_000000388983,Is there a bottle in the image?,no,no,1,0,There is no existence of a bottle in the image description.,B0,None
+655,COCO_val2014_000000368541_655,COCO_val2014_000000368541,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+656,COCO_val2014_000000044520_656,COCO_val2014_000000044520,Is there a traffic light in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+657,COCO_val2014_000000094944_657,COCO_val2014_000000094944,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+658,COCO_val2014_000000065001_658,COCO_val2014_000000065001,Is there a motorcycle in the image?,yes,yes,1,0,"Yes, there is a motorcycle in the image. It is parked among other motorcycles in what appears to be a parking lot or a similar outdoor area.",B0,None
+659,COCO_val2014_000000542145_659,COCO_val2014_000000542145,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+660,COCO_val2014_000000214244_660,COCO_val2014_000000214244,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The individual is wearing ski gear and appears to be skiing down a snowy slope.",B0,None
+661,COCO_val2014_000000355342_661,COCO_val2014_000000355342,Is there an orange in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+662,COCO_val2014_000000297078_662,COCO_val2014_000000297078,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The individual is wearing a black jacket with red accents and is engaged in skiing on a snowy slope.",B0,None
+663,COCO_val2014_000000318209_663,COCO_val2014_000000318209,Is there a dining table in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+664,COCO_val2014_000000300876_664,COCO_val2014_000000300876,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+665,COCO_val2014_000000252911_665,COCO_val2014_000000252911,Is there a car in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+666,COCO_val2014_000000060213_666,COCO_val2014_000000060213,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+667,COCO_val2014_000000489728_667,COCO_val2014_000000489728,Is there a laptop in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+668,COCO_val2014_000000562155_668,COCO_val2014_000000562155,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+669,COCO_val2014_000000495311_669,COCO_val2014_000000495311,Is there a truck in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+670,COCO_val2014_000000120648_670,COCO_val2014_000000120648,Is there a person in the image?,no,no,1,0,There is no person in the image.,B0,None
+671,COCO_val2014_000000331366_671,COCO_val2014_000000331366,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+672,COCO_val2014_000000281766_672,COCO_val2014_000000281766,Is there a handbag in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+673,COCO_val2014_000000071738_673,COCO_val2014_000000071738,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is a man with curly hair, wearing a black blazer over a plaid shirt and blue jeans, holding a guitar case.",B0,None
+674,COCO_val2014_000000378873_674,COCO_val2014_000000378873,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. They are standing near the produce section of the market.",B0,None
+675,COCO_val2014_000000401398_675,COCO_val2014_000000401398,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person appears to be a young child holding a teddy bear.",B0,None
+676,COCO_val2014_000000541783_676,COCO_val2014_000000541783,Is there a motorcycle in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+677,COCO_val2014_000000032610_677,COCO_val2014_000000032610,Is there a backpack in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+678,COCO_val2014_000000069863_678,COCO_val2014_000000069863,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+679,COCO_val2014_000000447787_679,COCO_val2014_000000447787,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+680,COCO_val2014_000000506178_680,COCO_val2014_000000506178,Is there a remote in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+681,COCO_val2014_000000214421_681,COCO_val2014_000000214421,Is there a backpack in the image?,no,no,1,0,<answer>No</answer>,B0,None
+682,COCO_val2014_000000482275_682,COCO_val2014_000000482275,Is there a vase in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+683,COCO_val2014_000000270609_683,COCO_val2014_000000270609,Is there a chair in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+684,COCO_val2014_000000336872_684,COCO_val2014_000000336872,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or body part in the image description.,B0,None
+685,COCO_val2014_000000008749_685,COCO_val2014_000000008749,Is there a person in the image?,no,no,1,0,There is no existence of any people in the image description.,B0,None
+686,COCO_val2014_000000407386_686,COCO_val2014_000000407386,Is there a laptop in the image?,yes,yes,1,0,"Yes, there is a laptop in the image. It is open and displaying a webpage on its screen.",B0,None
+687,COCO_val2014_000000252135_687,COCO_val2014_000000252135,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+688,COCO_val2014_000000163575_688,COCO_val2014_000000163575,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+689,COCO_val2014_000000406403_689,COCO_val2014_000000406403,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+690,COCO_val2014_000000383185_690,COCO_val2014_000000383185,Is there a banana in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+691,COCO_val2014_000000170365_691,COCO_val2014_000000170365,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+692,COCO_val2014_000000472143_692,COCO_val2014_000000472143,Is there a bottle in the image?,no,no,1,0,<answer>No</answer>,B0,None
+693,COCO_val2014_000000209290_693,COCO_val2014_000000209290,Is there a fork in the image?,yes,yes,1,0,"<think>Yes, there is a fork visible in the image. It is being held by the child and is positioned over the plate of food. The fork appears to be made of metal and has a handle that the child is gripping with their hand.</think>
+<answer>Yes</answer>",B0,None
+694,COCO_val2014_000000288576_694,COCO_val2014_000000288576,Is there a frisbee in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+695,COCO_val2014_000000115626_695,COCO_val2014_000000115626,Is there a motorcycle in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+696,COCO_val2014_000000108189_696,COCO_val2014_000000108189,Is there a sandwich in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+697,COCO_val2014_000000088507_697,COCO_val2014_000000088507,Is there a person in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+698,COCO_val2014_000000275863_698,COCO_val2014_000000275863,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The individual is bending over and appears to be engaged in some activity on the ground.",B0,None
+699,COCO_val2014_000000368541_699,COCO_val2014_000000368541,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+700,COCO_val2014_000000239347_700,COCO_val2014_000000239347,Is there a bed in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+701,COCO_val2014_000000102439_701,COCO_val2014_000000102439,Is there a tv in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+702,COCO_val2014_000000032610_702,COCO_val2014_000000032610,Is there a bench in the image?,yes,no,0,0,"<think>There is no mention of a bench in the image description. The objects described are laptops and a backpack on a table. Therefore, it is not possible to determine if there is a bench based solely on the given information.</think>",B0,None
+703,COCO_val2014_000000303534_703,COCO_val2014_000000303534,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+704,COCO_val2014_000000447787_704,COCO_val2014_000000447787,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+705,COCO_val2014_000000281766_705,COCO_val2014_000000281766,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+706,COCO_val2014_000000365822_706,COCO_val2014_000000365822,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+707,COCO_val2014_000000574790_707,COCO_val2014_000000574790,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+708,COCO_val2014_000000044993_708,COCO_val2014_000000044993,Is there an orange in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+709,COCO_val2014_000000163814_709,COCO_val2014_000000163814,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is riding a scooter on an asphalt surface, wearing a pink outfit and a helmet for safety.",B0,None
+710,COCO_val2014_000000081336_710,COCO_val2014_000000081336,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+711,COCO_val2014_000000189694_711,COCO_val2014_000000189694,Is there a bottle in the image?,yes,yes,1,0,"<answer>
+Yes",B0,None
+712,COCO_val2014_000000167724_712,COCO_val2014_000000167724,Is there an oven in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+713,COCO_val2014_000000069196_713,COCO_val2014_000000069196,Is there an airplane in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+714,COCO_val2014_000000245448_714,COCO_val2014_000000245448,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is wearing a black jacket and blue jeans, standing next to a motorcycle.",B0,None
+715,COCO_val2014_000000493753_715,COCO_val2014_000000493753,Is there a remote in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+716,COCO_val2014_000000148766_716,COCO_val2014_000000148766,Is there a bowl in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+717,COCO_val2014_000000543393_717,COCO_val2014_000000543393,Is there a person in the image?,no,no,1,0,There is no existence of any human figures or people in the image description.,B0,None
+718,COCO_val2014_000000069863_718,COCO_val2014_000000069863,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+719,COCO_val2014_000000544456_719,COCO_val2014_000000544456,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+720,COCO_val2014_000000277289_720,COCO_val2014_000000277289,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+721,COCO_val2014_000000105732_721,COCO_val2014_000000105732,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+722,COCO_val2014_000000498759_722,COCO_val2014_000000498759,Is there a car in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+723,COCO_val2014_000000155131_723,COCO_val2014_000000155131,Is there a sports ball in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+724,COCO_val2014_000000553992_724,COCO_val2014_000000553992,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The man in the foreground is wearing a light blue dress shirt and green pants, and he appears to be pointing at something off-screen. There is also a woman in a red shirt visible on the right side of the image.",B0,None
+725,COCO_val2014_000000564511_725,COCO_val2014_000000564511,Is there a wine glass in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+726,COCO_val2014_000000528905_726,COCO_val2014_000000528905,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is wearing a white shirt and appears to be jumping or reaching up towards something.",B0,None
+727,COCO_val2014_000000061507_727,COCO_val2014_000000061507,Is there a suitcase in the image?,yes,yes,1,0,"<answer>
+Yes",B0,None
+728,COCO_val2014_000000211674_728,COCO_val2014_000000211674,Is there a cup in the image?,no,no,1,0,There is no existence of a cup in the image description.,B0,None
+729,COCO_val2014_000000429033_729,COCO_val2014_000000429033,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is sitting in a chair and using a laptop computer.",B0,None
+730,COCO_val2014_000000308907_730,COCO_val2014_000000308907,Is there a person in the image?,yes,no,0,0,There is no existence of any people in the image description.,B0,None
+731,COCO_val2014_000000458325_731,COCO_val2014_000000458325,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+732,COCO_val2014_000000472143_732,COCO_val2014_000000472143,Is there a dining table in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+733,COCO_val2014_000000445200_733,COCO_val2014_000000445200,Is there a bowl in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+734,COCO_val2014_000000190788_734,COCO_val2014_000000190788,Is there a chair in the image?,no,yes,0,0,<answer>yes</answer>,B0,None
+735,COCO_val2014_000000183965_735,COCO_val2014_000000183965,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+736,COCO_val2014_000000246199_736,COCO_val2014_000000246199,Is there a banana in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+737,COCO_val2014_000000506483_737,COCO_val2014_000000506483,Is there a backpack in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+738,COCO_val2014_000000142774_738,COCO_val2014_000000142774,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+739,COCO_val2014_000000557016_739,COCO_val2014_000000557016,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+740,COCO_val2014_000000156282_740,COCO_val2014_000000156282,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+741,COCO_val2014_000000560064_741,COCO_val2014_000000560064,Is there a chair in the image?,no,yes,0,0,<answer>Yes</answer>,B0,None
+742,COCO_val2014_000000073182_742,COCO_val2014_000000073182,Is there a cup in the image?,no,no,1,0,There is no existence of a cup in the image description.,B0,None
+743,COCO_val2014_000000458325_743,COCO_val2014_000000458325,Is there a car in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+744,COCO_val2014_000000348469_744,COCO_val2014_000000348469,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+745,COCO_val2014_000000112664_745,COCO_val2014_000000112664,Is there a person in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+746,COCO_val2014_000000498100_746,COCO_val2014_000000498100,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+747,COCO_val2014_000000021327_747,COCO_val2014_000000021327,Is there a pizza in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+748,COCO_val2014_000000482476_748,COCO_val2014_000000482476,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+749,COCO_val2014_000000218224_749,COCO_val2014_000000218224,Is there a truck in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+750,COCO_val2014_000000431615_750,COCO_val2014_000000431615,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is wearing a white shirt and a red cap, and they are sitting on a boat.",B0,None
+751,COCO_val2014_000000208028_751,COCO_val2014_000000208028,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+752,COCO_val2014_000000505335_752,COCO_val2014_000000505335,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+753,COCO_val2014_000000039516_753,COCO_val2014_000000039516,Is there a spoon in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+754,COCO_val2014_000000388237_754,COCO_val2014_000000388237,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is standing on a skateboard, wearing a purple shirt and gray shorts.",B0,None
+755,COCO_val2014_000000456178_755,COCO_val2014_000000456178,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+756,COCO_val2014_000000200739_756,COCO_val2014_000000200739,Is there a truck in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+757,COCO_val2014_000000497599_757,COCO_val2014_000000497599,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+758,COCO_val2014_000000059383_758,COCO_val2014_000000059383,Is there a sink in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+759,COCO_val2014_000000207205_759,COCO_val2014_000000207205,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+760,COCO_val2014_000000419453_760,COCO_val2014_000000419453,Is there an umbrella in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+761,COCO_val2014_000000156704_761,COCO_val2014_000000156704,Is there an umbrella in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+762,COCO_val2014_000000303534_762,COCO_val2014_000000303534,Is there a person in the image?,no,no,1,0,There is no person in the image.,B0,None
+763,COCO_val2014_000000170077_763,COCO_val2014_000000170077,Is there a wine glass in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+764,COCO_val2014_000000367528_764,COCO_val2014_000000367528,Is there a bottle in the image?,no,no,1,0,There is no existence of a bottle in the image description.,B0,None
+765,COCO_val2014_000000533201_765,COCO_val2014_000000533201,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+766,COCO_val2014_000000349936_766,COCO_val2014_000000349936,Is there a chair in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+767,COCO_val2014_000000538236_767,COCO_val2014_000000538236,Is there a dining table in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+768,COCO_val2014_000000246199_768,COCO_val2014_000000246199,Is there an orange in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+769,COCO_val2014_000000501652_769,COCO_val2014_000000501652,Is there a bottle in the image?,no,no,1,0,<answer>No</answer>,B0,None
+770,COCO_val2014_000000446651_770,COCO_val2014_000000446651,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+771,COCO_val2014_000000521643_771,COCO_val2014_000000521643,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or person in the image description.,B0,None
+772,COCO_val2014_000000293564_772,COCO_val2014_000000293564,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+773,COCO_val2014_000000316700_773,COCO_val2014_000000316700,Is there a dining table in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+774,COCO_val2014_000000249715_774,COCO_val2014_000000249715,Is there a cup in the image?,no,unparsed,0,1,"<think>
+Let's analyze the image carefully:
+- There is a woman wearing a pink jacket.
+- There is a man standing in front of her.
+- The setting appears to be an office or conference room with chairs arranged in rows.
+- There are no visible cups in the image.
+Therefore, based on the information",B0,None
+775,COCO_val2014_000000083275_775,COCO_val2014_000000083275,Is there a baseball glove in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+776,COCO_val2014_000000567886_776,COCO_val2014_000000567886,Is there a teddy bear in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+777,COCO_val2014_000000574692_777,COCO_val2014_000000574692,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+778,COCO_val2014_000000032610_778,COCO_val2014_000000032610,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+779,COCO_val2014_000000018150_779,COCO_val2014_000000018150,Is there a backpack in the image?,yes,unparsed,0,1,"<think>Let's analyze the image step-by-step to determine if there is a backpack present:
+
+1. The image shows two people: an adult and a child.
+2. The adult is holding a slice of pizza.
+3. The child is looking at the pizza slice.
+4. There is a green stuffed animal",B0,None
+780,COCO_val2014_000000167724_780,COCO_val2014_000000167724,Is there a spoon in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+781,COCO_val2014_000000041180_781,COCO_val2014_000000041180,Is there a backpack in the image?,yes,yes,1,0,"<answer>
+Yes",B0,None
+782,COCO_val2014_000000331366_782,COCO_val2014_000000331366,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+783,COCO_val2014_000000093946_783,COCO_val2014_000000093946,Is there a bottle in the image?,no,no,1,0,There is no existence of a bottle in the image description.,B0,None
+784,COCO_val2014_000000023731_784,COCO_val2014_000000023731,Is there a person in the image?,no,no,1,0,There is no existence of any human figure in the image description.,B0,None
+785,COCO_val2014_000000084410_785,COCO_val2014_000000084410,Is there a vase in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+786,COCO_val2014_000000333237_786,COCO_val2014_000000333237,Is there a bed in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+787,COCO_val2014_000000208028_787,COCO_val2014_000000208028,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+788,COCO_val2014_000000183965_788,COCO_val2014_000000183965,Is there a bowl in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+789,COCO_val2014_000000376959_789,COCO_val2014_000000376959,Is there a bottle in the image?,no,no,1,0,<answer>No</answer>,B0,None
+790,COCO_val2014_000000382670_790,COCO_val2014_000000382670,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. They are standing near the water's edge, possibly observing or interacting with the scene.",B0,None
+791,COCO_val2014_000000120792_791,COCO_val2014_000000120792,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+792,COCO_val2014_000000346707_792,COCO_val2014_000000346707,Is there a person in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+793,COCO_val2014_000000468934_793,COCO_val2014_000000468934,Is there a cup in the image?,no,no,1,0,There is no existence of a cup in the image description.,B0,None
+794,COCO_val2014_000000155131_794,COCO_val2014_000000155131,Is there a chair in the image?,no,yes,0,0,<answer>Yes</answer>,B0,None
+795,COCO_val2014_000000080022_795,COCO_val2014_000000080022,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The individual is wearing a white outfit and appears to be on a tennis court.",B0,None
+796,COCO_val2014_000000205206_796,COCO_val2014_000000205206,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+797,COCO_val2014_000000363908_797,COCO_val2014_000000363908,Is there a sports ball in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+798,COCO_val2014_000000170517_798,COCO_val2014_000000170517,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+799,COCO_val2014_000000377951_799,COCO_val2014_000000377951,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+800,COCO_val2014_000000429913_800,COCO_val2014_000000429913,Is there a baseball glove in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+801,COCO_val2014_000000574790_801,COCO_val2014_000000574790,Is there a traffic light in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+802,COCO_val2014_000000007795_802,COCO_val2014_000000007795,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+803,COCO_val2014_000000363908_803,COCO_val2014_000000363908,Is there a baseball glove in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+804,COCO_val2014_000000461331_804,COCO_val2014_000000461331,Is there a microwave in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+805,COCO_val2014_000000396068_805,COCO_val2014_000000396068,Is there a tv in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+806,COCO_val2014_000000092624_806,COCO_val2014_000000092624,Is there a zebra in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+807,COCO_val2014_000000115636_807,COCO_val2014_000000115636,Is there a horse in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+808,COCO_val2014_000000184338_808,COCO_val2014_000000184338,Is there a truck in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+809,COCO_val2014_000000054025_809,COCO_val2014_000000054025,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+810,COCO_val2014_000000452297_810,COCO_val2014_000000452297,Is there a person in the image?,no,no,1,0,<answer>No</answer>,B0,None
+811,COCO_val2014_000000113701_811,COCO_val2014_000000113701,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+812,COCO_val2014_000000554328_812,COCO_val2014_000000554328,Is there a sports ball in the image?,yes,no,0,0,There is no existence of a sports ball in the image description.,B0,None
+813,COCO_val2014_000000355776_813,COCO_val2014_000000355776,Is there a sink in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+814,COCO_val2014_000000497599_814,COCO_val2014_000000497599,Is there a chair in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+815,COCO_val2014_000000016775_815,COCO_val2014_000000016775,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+816,COCO_val2014_000000105732_816,COCO_val2014_000000105732,Is there a backpack in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+817,COCO_val2014_000000516601_817,COCO_val2014_000000516601,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. They are standing on skis at the top of a snowy slope, preparing to ski down.",B0,None
+818,COCO_val2014_000000354976_818,COCO_val2014_000000354976,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+819,COCO_val2014_000000204360_819,COCO_val2014_000000204360,Is there a person in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+820,COCO_val2014_000000288042_820,COCO_val2014_000000288042,Is there a truck in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+821,COCO_val2014_000000300368_821,COCO_val2014_000000300368,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+822,COCO_val2014_000000506178_822,COCO_val2014_000000506178,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person appears to be a man wearing a black t-shirt and jeans, standing indoors with his arms raised.",B0,None
+823,COCO_val2014_000000204100_823,COCO_val2014_000000204100,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+824,COCO_val2014_000000437347_824,COCO_val2014_000000437347,Is there a sports ball in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+825,COCO_val2014_000000245448_825,COCO_val2014_000000245448,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+826,COCO_val2014_000000539251_826,COCO_val2014_000000539251,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+827,COCO_val2014_000000246999_827,COCO_val2014_000000246999,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+828,COCO_val2014_000000199959_828,COCO_val2014_000000199959,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+829,COCO_val2014_000000414516_829,COCO_val2014_000000414516,Is there a dining table in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+830,COCO_val2014_000000459680_830,COCO_val2014_000000459680,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+831,COCO_val2014_000000565941_831,COCO_val2014_000000565941,Is there a dining table in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+832,COCO_val2014_000000505542_832,COCO_val2014_000000505542,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+833,COCO_val2014_000000018918_833,COCO_val2014_000000018918,Is there a bowl in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+834,COCO_val2014_000000427113_834,COCO_val2014_000000427113,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+835,COCO_val2014_000000071738_835,COCO_val2014_000000071738,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+836,COCO_val2014_000000031773_836,COCO_val2014_000000031773,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The hand of a person is visible on the right side of the desk, using the laptop.",B0,None
+837,COCO_val2014_000000286342_837,COCO_val2014_000000286342,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+838,COCO_val2014_000000288576_838,COCO_val2014_000000288576,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+839,COCO_val2014_000000120792_839,COCO_val2014_000000120792,Is there a remote in the image?,yes,yes,1,0,"<answer>
+Yes",B0,None
+840,COCO_val2014_000000142056_840,COCO_val2014_000000142056,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+841,COCO_val2014_000000505933_841,COCO_val2014_000000505933,Is there a truck in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+842,COCO_val2014_000000120648_842,COCO_val2014_000000120648,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+843,COCO_val2014_000000349936_843,COCO_val2014_000000349936,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+844,COCO_val2014_000000243158_844,COCO_val2014_000000243158,Is there a bottle in the image?,yes,yes,1,0,"<answer>
+Yes, there is a bottle in the image. It is placed on the coffee table between the two beige couches.",B0,None
+845,COCO_val2014_000000262736_845,COCO_val2014_000000262736,Is there a dog in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+846,COCO_val2014_000000175506_846,COCO_val2014_000000175506,Is there a frisbee in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+847,COCO_val2014_000000231589_847,COCO_val2014_000000231589,Is there a cup in the image?,no,no,1,0,There is no existence of a cup in the image description.,B0,None
+848,COCO_val2014_000000050627_848,COCO_val2014_000000050627,Is there a baseball glove in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+849,COCO_val2014_000000007795_849,COCO_val2014_000000007795,Is there a clock in the image?,yes,unparsed,0,1,"<think>The image shows two beds with white linens and decorative pillows. There is a lamp on the nightstand between the beds, but no clock is visible in the image. Therefore, the answer to whether there is a clock in the image is no.
+</think>",B0,None
+850,COCO_val2014_000000365822_850,COCO_val2014_000000365822,Is there a chair in the image?,yes,yes,1,0,<answer>yes,B0,None
+851,COCO_val2014_000000579277_851,COCO_val2014_000000579277,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+852,COCO_val2014_000000560744_852,COCO_val2014_000000560744,Is there a handbag in the image?,no,no,1,0,<answer>No</answer>,B0,None
+853,COCO_val2014_000000170077_853,COCO_val2014_000000170077,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+854,COCO_val2014_000000147289_854,COCO_val2014_000000147289,Is there a fire hydrant in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+855,COCO_val2014_000000100215_855,COCO_val2014_000000100215,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or person in the image description.,B0,None
+856,COCO_val2014_000000429913_856,COCO_val2014_000000429913,Is there a sports ball in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+857,COCO_val2014_000000084447_857,COCO_val2014_000000084447,Is there a bicycle in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+858,COCO_val2014_000000427113_858,COCO_val2014_000000427113,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+859,COCO_val2014_000000091954_859,COCO_val2014_000000091954,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or person in the image description.,B0,None
+860,COCO_val2014_000000465346_860,COCO_val2014_000000465346,Is there a fork in the image?,yes,unparsed,0,1,"<think>The image shows a plate with a sandwich and some fries. There is no visible fork in the image. The question asks if there is a fork present, but based on what I can see, there is none.</think>",B0,None
+861,COCO_val2014_000000354976_861,COCO_val2014_000000354976,Is there a bottle in the image?,no,no,1,0,<answer>No</answer>,B0,None
+862,COCO_val2014_000000574790_862,COCO_val2014_000000574790,Is there a truck in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+863,COCO_val2014_000000382617_863,COCO_val2014_000000382617,Is there a person in the image?,no,no,1,0,There is no person in the image.,B0,None
+864,COCO_val2014_000000236865_864,COCO_val2014_000000236865,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is a young girl standing on a sidewalk.",B0,None
+865,COCO_val2014_000000328301_865,COCO_val2014_000000328301,Is there a car in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+866,COCO_val2014_000000102906_866,COCO_val2014_000000102906,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+867,COCO_val2014_000000196462_867,COCO_val2014_000000196462,Is there a fork in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+868,COCO_val2014_000000312406_868,COCO_val2014_000000312406,Is there a cup in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+869,COCO_val2014_000000361430_869,COCO_val2014_000000361430,Is there a spoon in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+870,COCO_val2014_000000001171_870,COCO_val2014_000000001171,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+871,COCO_val2014_000000575355_871,COCO_val2014_000000575355,Is there a person in the image?,no,no,1,0,There is no existence of any people in the image description.,B0,None
+872,COCO_val2014_000000498374_872,COCO_val2014_000000498374,Is there a toilet in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+873,COCO_val2014_000000455157_873,COCO_val2014_000000455157,Is there a dining table in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+874,COCO_val2014_000000113701_874,COCO_val2014_000000113701,Is there a bed in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+875,COCO_val2014_000000015338_875,COCO_val2014_000000015338,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+876,COCO_val2014_000000489728_876,COCO_val2014_000000489728,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+877,COCO_val2014_000000302405_877,COCO_val2014_000000302405,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is wearing a gray snowsuit and is standing on a snow-covered slope with their arms raised in the air.",B0,None
+878,COCO_val2014_000000246999_878,COCO_val2014_000000246999,Is there a person in the image?,no,no,1,0,"<think>
+There is no existence of any human figures or people in the image description. The focus is on objects and their arrangement within the room.
+</think>
+<answer>
+No",B0,None
+879,COCO_val2014_000000198312_879,COCO_val2014_000000198312,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+880,COCO_val2014_000000327771_880,COCO_val2014_000000327771,Is there a dining table in the image?,yes,unparsed,0,1,"<think>
+The image shows a bedroom setting with a bed, nightstand, and some decorative items. There is no mention of a dining table in the image description. Therefore, it is not present.
+</think>
+<answer>
+No, there is no dining table in the image.",B0,None
+881,COCO_val2014_000000516916_881,COCO_val2014_000000516916,Is there a tv in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+882,COCO_val2014_000000227227_882,COCO_val2014_000000227227,Is there a dog in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+883,COCO_val2014_000000468169_883,COCO_val2014_000000468169,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+884,COCO_val2014_000000514248_884,COCO_val2014_000000514248,Is there a horse in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+885,COCO_val2014_000000311327_885,COCO_val2014_000000311327,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+886,COCO_val2014_000000141278_886,COCO_val2014_000000141278,Is there a tv in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+887,COCO_val2014_000000183965_887,COCO_val2014_000000183965,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or presence in the image description.,B0,None
+888,COCO_val2014_000000501898_888,COCO_val2014_000000501898,Is there a tennis racket in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+889,COCO_val2014_000000379162_889,COCO_val2014_000000379162,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+890,COCO_val2014_000000148766_890,COCO_val2014_000000148766,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or person in the image description.,B0,None
+891,COCO_val2014_000000246928_891,COCO_val2014_000000246928,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+892,COCO_val2014_000000574057_892,COCO_val2014_000000574057,Is there a train in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+893,COCO_val2014_000000534942_893,COCO_val2014_000000534942,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+894,COCO_val2014_000000318550_894,COCO_val2014_000000318550,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+895,COCO_val2014_000000418680_895,COCO_val2014_000000418680,Is there a skis in the image?,yes,no,0,0,<answer>no</answer>,B0,None
+896,COCO_val2014_000000468169_896,COCO_val2014_000000468169,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+897,COCO_val2014_000000554002_897,COCO_val2014_000000554002,Is there a chair in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+898,COCO_val2014_000000304387_898,COCO_val2014_000000304387,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+899,COCO_val2014_000000178078_899,COCO_val2014_000000178078,Is there a motorcycle in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+900,COCO_val2014_000000298633_900,COCO_val2014_000000298633,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+901,COCO_val2014_000000288639_901,COCO_val2014_000000288639,Is there a bottle in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+902,COCO_val2014_000000122962_902,COCO_val2014_000000122962,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image.",B0,None
+903,COCO_val2014_000000377352_903,COCO_val2014_000000377352,Is there a cup in the image?,no,no,1,0,There is no existence of a cup in the image description.,B0,None
+904,COCO_val2014_000000462805_904,COCO_val2014_000000462805,Is there a dining table in the image?,no,no,1,0,There is no existence of a dining table in any of the captions provided.,B0,None
+905,COCO_val2014_000000114710_905,COCO_val2014_000000114710,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is standing next to a sheep and smiling at the camera.",B0,None
+906,COCO_val2014_000000280810_906,COCO_val2014_000000280810,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+907,COCO_val2014_000000424642_907,COCO_val2014_000000424642,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+908,COCO_val2014_000000153865_908,COCO_val2014_000000153865,Is there a kite in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+909,COCO_val2014_000000429580_909,COCO_val2014_000000429580,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+910,COCO_val2014_000000477598_910,COCO_val2014_000000477598,Is there a frisbee in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+911,COCO_val2014_000000408757_911,COCO_val2014_000000408757,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+912,COCO_val2014_000000353180_912,COCO_val2014_000000353180,Is there a backpack in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+913,COCO_val2014_000000114710_913,COCO_val2014_000000114710,Is there a backpack in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+914,COCO_val2014_000000559547_914,COCO_val2014_000000559547,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+915,COCO_val2014_000000281028_915,COCO_val2014_000000281028,Is there a person in the image?,yes,no,0,0,There is no existence of any people in the image description.,B0,None
+916,COCO_val2014_000000236865_916,COCO_val2014_000000236865,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+917,COCO_val2014_000000314992_917,COCO_val2014_000000314992,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+918,COCO_val2014_000000407386_918,COCO_val2014_000000407386,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+919,COCO_val2014_000000418471_919,COCO_val2014_000000418471,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+920,COCO_val2014_000000549390_920,COCO_val2014_000000549390,Is there a backpack in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+921,COCO_val2014_000000083275_921,COCO_val2014_000000083275,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+922,COCO_val2014_000000114710_922,COCO_val2014_000000114710,Is there a sheep in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+923,COCO_val2014_000000236370_923,COCO_val2014_000000236370,Is there a cup in the image?,no,no,1,0,<answer>No</answer>,B0,None
+924,COCO_val2014_000000288639_924,COCO_val2014_000000288639,Is there a toothbrush in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+925,COCO_val2014_000000142056_925,COCO_val2014_000000142056,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+926,COCO_val2014_000000573796_926,COCO_val2014_000000573796,Is there an apple in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+927,COCO_val2014_000000468169_927,COCO_val2014_000000468169,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is wearing a red shirt and a blue helmet, holding a baseball bat, and standing on a baseball field with a fence in the background.",B0,None
+928,COCO_val2014_000000142774_928,COCO_val2014_000000142774,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+929,COCO_val2014_000000336872_929,COCO_val2014_000000336872,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+930,COCO_val2014_000000418471_930,COCO_val2014_000000418471,Is there a bottle in the image?,no,no,1,0,<answer>No</answer>,B0,None
+931,COCO_val2014_000000199764_931,COCO_val2014_000000199764,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is wearing overalls and is standing behind a table with various items on it.",B0,None
+932,COCO_val2014_000000239130_932,COCO_val2014_000000239130,Is there a bicycle in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+933,COCO_val2014_000000125524_933,COCO_val2014_000000125524,Is there a dining table in the image?,no,no,1,0,There is no existence of a dining table in the image description.,B0,None
+934,COCO_val2014_000000006033_934,COCO_val2014_000000006033,Is there a suitcase in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+935,COCO_val2014_000000238691_935,COCO_val2014_000000238691,Is there a backpack in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+936,COCO_val2014_000000332908_936,COCO_val2014_000000332908,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or person in the image description.,B0,None
+937,COCO_val2014_000000313034_937,COCO_val2014_000000313034,Is there a bottle in the image?,yes,yes,1,0,"<answer>
+Yes",B0,None
+938,COCO_val2014_000000463640_938,COCO_val2014_000000463640,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+939,COCO_val2014_000000355256_939,COCO_val2014_000000355256,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+940,COCO_val2014_000000493753_940,COCO_val2014_000000493753,Is there a chair in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+941,COCO_val2014_000000336872_941,COCO_val2014_000000336872,Is there a bowl in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+942,COCO_val2014_000000397705_942,COCO_val2014_000000397705,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+943,COCO_val2014_000000156704_943,COCO_val2014_000000156704,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is wearing a red and black wetsuit and is running on the beach with a blue surfboard.",B0,None
+944,COCO_val2014_000000323752_944,COCO_val2014_000000323752,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+945,COCO_val2014_000000427113_945,COCO_val2014_000000427113,Is there a bench in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+946,COCO_val2014_000000401398_946,COCO_val2014_000000401398,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+947,COCO_val2014_000000338291_947,COCO_val2014_000000338291,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+948,COCO_val2014_000000249720_948,COCO_val2014_000000249720,Is there a traffic light in the image?,yes,unparsed,0,1,"<think>The image description mentions a stop sign and a traffic light, but it does not specify their exact locations or positions relative to each other. Therefore, I cannot determine if there is a traffic light in the image based solely on this information.
+</think>
+<answer>No, there is no traffic light in the",B0,None
+949,COCO_val2014_000000122962_949,COCO_val2014_000000122962,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+950,COCO_val2014_000000355342_950,COCO_val2014_000000355342,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+951,COCO_val2014_000000275863_951,COCO_val2014_000000275863,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+952,COCO_val2014_000000329717_952,COCO_val2014_000000329717,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+953,COCO_val2014_000000115636_953,COCO_val2014_000000115636,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+954,COCO_val2014_000000538236_954,COCO_val2014_000000538236,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+955,COCO_val2014_000000474741_955,COCO_val2014_000000474741,Is there a backpack in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+956,COCO_val2014_000000178078_956,COCO_val2014_000000178078,Is there a person in the image?,no,no,1,0,There is no existence of any people in the image description.,B0,None
+957,COCO_val2014_000000384970_957,COCO_val2014_000000384970,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+958,COCO_val2014_000000434179_958,COCO_val2014_000000434179,Is there a chair in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+959,COCO_val2014_000000240434_959,COCO_val2014_000000240434,Is there a person in the image?,yes,no,0,0,There is no existence of any people in the image description.,B0,None
+960,COCO_val2014_000000199940_960,COCO_val2014_000000199940,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+961,COCO_val2014_000000333756_961,COCO_val2014_000000333756,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The individual appears to be playing tennis, as they are holding a racket and are in the middle of a serve or return.",B0,None
+962,COCO_val2014_000000243158_962,COCO_val2014_000000243158,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+963,COCO_val2014_000000456552_963,COCO_val2014_000000456552,Is there a bench in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+964,COCO_val2014_000000323752_964,COCO_val2014_000000323752,Is there a chair in the image?,no,no,1,0,There is no existence of a chair in the image description.,B0,None
+965,COCO_val2014_000000406403_965,COCO_val2014_000000406403,Is there a skis in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+966,COCO_val2014_000000015738_966,COCO_val2014_000000015738,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is a male tennis player who is in the middle of playing a match. He is wearing a light blue shirt, black shorts, white socks, and white shoes. He has a white headband and is holding a tennis racket.",B0,None
+967,COCO_val2014_000000307166_967,COCO_val2014_000000307166,Is there a pizza in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+968,COCO_val2014_000000374061_968,COCO_val2014_000000374061,Is there a person in the image?,no,no,1,0,There is no existence of a person in the image description.,B0,None
+969,COCO_val2014_000000200583_969,COCO_val2014_000000200583,Is there a bottle in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+970,COCO_val2014_000000528136_970,COCO_val2014_000000528136,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The person is standing to the right of the white van with a satellite dish on top.",B0,None
+971,COCO_val2014_000000170365_971,COCO_val2014_000000170365,Is there a potted plant in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+972,COCO_val2014_000000470699_972,COCO_val2014_000000470699,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+973,COCO_val2014_000000311327_973,COCO_val2014_000000311327,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+974,COCO_val2014_000000245642_974,COCO_val2014_000000245642,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The view is from the perspective of someone riding a bicycle, as indicated by the handlebars and the road ahead.",B0,None
+975,COCO_val2014_000000303099_975,COCO_val2014_000000303099,Is there a car in the image?,no,no,1,0,<answer>No</answer>,B0,None
+976,COCO_val2014_000000092624_976,COCO_val2014_000000092624,Is there a person in the image?,no,no,1,0,There is no existence of any human figures in the image description.,B0,None
+977,COCO_val2014_000000493753_977,COCO_val2014_000000493753,Is there a person in the image?,no,no,1,0,There is no person visible in the image.,B0,None
+978,COCO_val2014_000000278771_978,COCO_val2014_000000278771,Is there a dining table in the image?,no,no,1,0,<answer>No</answer>,B0,None
+979,COCO_val2014_000000283412_979,COCO_val2014_000000283412,Is there a chair in the image?,no,unparsed,0,1,"<think>The image shows a white dog lying on a table next to a newspaper and a mug. There is no visible furniture like a chair in the image. The background appears to be indoors with some furniture, but it's not clear if there is a chair present or not.</think>",B0,None
+980,COCO_val2014_000000392364_980,COCO_val2014_000000392364,Is there a car in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+981,COCO_val2014_000000147289_981,COCO_val2014_000000147289,Is there a car in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+982,COCO_val2014_000000506178_982,COCO_val2014_000000506178,Is there a chair in the image?,no,no,1,0,<answer>No</answer>,B0,None
+983,COCO_val2014_000000374061_983,COCO_val2014_000000374061,Is there a cat in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+984,COCO_val2014_000000153300_984,COCO_val2014_000000153300,Is there a person in the image?,yes,yes,1,0,"Yes, there is a person in the image. The hands of an individual can be seen holding a plate with a dessert and cutting into it.",B0,None
+985,COCO_val2014_000000218224_985,COCO_val2014_000000218224,Is there an airplane in the image?,yes,yes,1,0,"Yes, there is an airplane in the image. It is a WestJet airplane parked on the tarmac at night.",B0,None
+986,COCO_val2014_000000572260_986,COCO_val2014_000000572260,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+987,COCO_val2014_000000294475_987,COCO_val2014_000000294475,Is there a bottle in the image?,yes,yes,1,0,"<answer>
+Yes",B0,None
+988,COCO_val2014_000000579277_988,COCO_val2014_000000579277,Is there a person in the image?,yes,yes,1,0,"<answer>
+Yes",B0,None
+989,COCO_val2014_000000356424_989,COCO_val2014_000000356424,Is there a handbag in the image?,no,no,1,0,"<answer>
+no",B0,None
+990,COCO_val2014_000000501294_990,COCO_val2014_000000501294,Is there a chair in the image?,no,yes,0,0,<answer>Yes</answer>,B0,None
+991,COCO_val2014_000000378751_991,COCO_val2014_000000378751,Is there a person in the image?,no,no,1,0,There is no existence of any human figure or body in the image description.,B0,None
+992,COCO_val2014_000000355776_992,COCO_val2014_000000355776,Is there a bottle in the image?,no,yes,0,0,"<answer>
+Yes",B0,None
+993,COCO_val2014_000000045685_993,COCO_val2014_000000045685,Is there a tennis racket in the image?,yes,no,0,0,<answer>No</answer>,B0,None
+994,COCO_val2014_000000007320_994,COCO_val2014_000000007320,Is there a car in the image?,no,no,1,0,There is no existence of a car in the image description.,B0,None
+995,COCO_val2014_000000246145_995,COCO_val2014_000000246145,Is there a clock in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+996,COCO_val2014_000000042685_996,COCO_val2014_000000042685,Is there a bowl in the image?,yes,yes,1,0,"<answer>
+Yes, there is a bowl in the image. It is located near the bottom right corner of the pizza box.",B0,None
+997,COCO_val2014_000000108189_997,COCO_val2014_000000108189,Is there a dining table in the image?,yes,yes,1,0,<answer>yes</answer>,B0,None
+998,COCO_val2014_000000017708_998,COCO_val2014_000000017708,Is there a boat in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None
+999,COCO_val2014_000000358255_999,COCO_val2014_000000358255,Is there a bed in the image?,yes,yes,1,0,<answer>Yes</answer>,B0,None

@@ -1,0 +1,11 @@
+Compact mechanistic diagnostic on N=192 POPE-popular examples.
+
+SFT degradation. B1_sft has POPE accuracy 0.781, yes-rate 0.349, no-rate 0.641, and unparsed-rate 0.010. Compared with the later B2_sft@40 baseline, the likely cause of the SFT-only degradation is lower recall on present-object questions. This is plausible because Qwen2.5-VL-3B-Instruct is already instruction tuned; a small LoRA SFT pass can shift answer calibration and output format without improving visual grounding.
+
+Process-reward transitions. Against B2_sft@40, process_reward@40 rescues 2 gold=no examples while harming 0, and rescues 2 gold=yes examples while harming 2. The process-reward improvement is concentrated more on gold=no cases, which supports the intended hallucination-reduction interpretation: it helps reject absent objects.
+
+VIB alignment. The frozen VIB score remains positively aligned with POPE correctness under process-reward (correct-minus-wrong VIB gap=+0.263, corr=+0.307). This supports using the VIB signal as a weak but meaningful grounding discriminator after GRPO.
+
+Attention drift. Layerwise attention drift shows that process-reward induces a distinct mid-layer attention-feature movement relative to B2, so the method is not merely reproducing the fair baseline.
+
+Overall interpretation. These diagnostics support a cautious mechanism: the process reward is not a broad reasoning reward, but it can act as a weak visual-grounding/calibration signal on the directly targeted POPE object-presence setting. If the VIB-correctness gap is positive, the result supports the thesis that internal attention features contain useful grounding information after GRPO. If the gap is weak, the result should be framed as evidence for a discriminator-to-reward mismatch: VIB detects hallucination better than it serves as a direct policy-optimization reward.

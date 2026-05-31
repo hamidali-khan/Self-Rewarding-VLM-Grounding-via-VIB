@@ -1,0 +1,8 @@
+{
+  "a1_layers9-24": {
+    "cached": true
+  },
+  "a2_reward_only_vib": {
+    "note": "Optional: fork run_grpo with weights=[0, 0, alpha_grounding]. Skipped in small loop to save compute."
+  }
+}
